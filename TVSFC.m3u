@@ -1,79 +1,79 @@
 #EXTM3U 
-#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Geo-blocked
+#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Guate
 https://guastream.com:3274/stream/play.m3u8
-#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Opc.2
+#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Opc.2 Guate 
 http://181.119.177.253:8000/play/a03o/index.m3u8
-#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Opc.3
+#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="✅ TV GUATEMALA ✅",Canal 3 El Super Canal SD Opc.3 Guate
 http://45.5.118.152:8000/play/a0ab/index.m3u8
-#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Geo-blocked
+#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Guate 
 https://guastream.com:3695/stream/play.m3u8
-#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Opc.2
+#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Opc.2 Guate 
 http://181.119.177.253:8000/play/a03n/index.m3u8
-#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Opc.3
+#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Opc.3 Guate 
 http://45.5.118.152:8000/play/a03w/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStLF-WdfCgryhoTkpUSWv1vfyYYXGUCwlYmg&s" group-title="✅ TV GUATEMALA ✅",Canal 9 Coatevision
-https://usher.ttvnw.net/api/v2/channel/hls/canal__9.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiYjc2Y2FiNDktMTFiMC00MTk2LWExZTgtMjAzMjZjY2JlMjVhIiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL20udHdpdGNoLnR2L2NhbmFsX185In0%3D&allow_audio_only=true&allow_source=true&browser_family=chrome&browser_version=158.0&cdm=wv&device_model=25028RN03L&enable_score=true&fast_bread=true&include_unavailable=true&lang=es&multigroup_video=true&os_name=Android&os_version=15&p=7673963&platform=androidtv_web_tv&play_session_id=a1e73436483f4963bf70b1f134267d6b&player_backend=mediaplayer&player_version=1.59.0-rc.2&playlist_include_framerate=true&reassignments_supported=true&sig=2d86dc516bfd36b232c7d0756fa48313351d932e&supported_codecs=av1,h265,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22canal__9%22%2C%22channel_id%22%3A969961167%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%22ac2c2e938e6ab7a4%22%2C%22expires%22%3A1796270432%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22mobile_web%22%2C%22player_type%22%3A%22vertical%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2245.228.233.58%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%2C%22AUTHZ_GEO%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1
-#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Nacional
+#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Guate 
 http://181.119.177.253:8000/play/a034/index.m3u8
-#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Nacional Opc.2
+#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Guate Opc.2
 http://179.60.224.196:8000/play/a0dv/index.m3u8
-#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Nacional Opc.3
+#EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Guate Opc.3
 http://45.5.118.152:8000/play/a02t/index.m3u8
-#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Nacional
+#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Guate 
 http://181.119.177.253:8000/play/a033/index.m3u8
-#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Nacional Opc.2
+#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Guate Opc.2
 http://45.5.118.152:8000/play/a02s/index.m3u8
-#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Nacional Opc.3
+#EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Guate Opc.3
 http://190.61.101.11:7050/play/a07f/index.m3u8?hls
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TN23" tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2022/03/TN23-2-700x432.jpg" group-title="✅ TV GUATEMALA ✅",TN23 HD Nacional 
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TN23" tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2022/03/TN23-2-700x432.jpg" group-title="✅ TV GUATEMALA ✅",TN23 HD Guate
 https://dlaznbhr6a7r9.cloudfront.net/0_3/index.m3u8
-#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Nacional
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Guate
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
-#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Nacional Opc.2
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Guate Opc.2
 https://guastream.com:3249/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="✅ TV GUATEMALA ✅",TVGT PLUS HD Nacional
+#EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="✅ TV GUATEMALA ✅",TVGT PLUS HD Guate 
 https://guastream.com:3905/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="✅ TV GUATEMALA ✅",A+ Guate HD Nacional 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="✅ TV GUATEMALA ✅",A+ Guate HD Guate
 http://179.60.224.196:8000/play/a0e2/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="✅ TV GUATEMALA ✅",A+ Guate HD Opc.2 Nacional 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="✅ TV GUATEMALA ✅",A+ Guate HD Opc.2 Guate
 http://181.119.177.253:8000/play/a05d/index.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TV Azteca Guate HD" tvg-logo="https://tvaztecaguate.com/wp-content/uploads/2022/02/Tv-Azteca-Guate.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate HD Nacional 
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338863
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Nacional 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Guate
 http://45.5.118.152:8000/play/a03v/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.2 Guate 
 http://190.61.101.11:7050/play/a06v/index.m3u8?hls
-#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.3
+#EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.3 Guate 
 http://181.119.177.253:8000/play/a03m/index.m3u8
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Guatevision HD" tvg-logo="https://prensalibre-com-develop.go-vip.co/guatevision/wp-content/uploads/sites/2/2026/04/Diseno-sin-titulo.png?quality=82" group-title="✅ TV GUATEMALA ✅",Guatevision FHD
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Guatevision HD" tvg-logo="https://prensalibre-com-develop.go-vip.co/guatevision/wp-content/uploads/sites/2/2026/04/Diseno-sin-titulo.png?quality=82" group-title="✅ TV GUATEMALA ✅",Guatevision FHD Guate
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8?_=1794933327372&dnt=true&dual_render=1&player=69f948387c9694d4da443389&uid=CNk3q34oJelnY8MH4Lm7BQMkAT6zdNOb&sid=bON0Ji2t0cu5ywY5u9MsLENdCMZRtX0g&pid=ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj&an=lightning-player&at=web-app&av=v1.0.122&sc=0&ref=mdstrm.com&res=360x820&ext_pb=0&CMCD=cid%3D%2269f8df22a762c9b1ab3eabca%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj%22%2Csu
-#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión HD 
+#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión HD Guate
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
-#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión SD Opc.2
+#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión SD Opc.2 Guate
 http://190.61.101.11:7050/play/a088/index.m3u8?hls
-#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión SD Opc.3
+#EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión SD Opc.3 Guate 
 http://45.5.118.152:8000/play/a0c0/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStLF-WdfCgryhoTkpUSWv1vfyYYXGUCwlYmg&s" group-title="✅ TV GUATEMALA ✅",Canal 9 Coatevision Coatepeque Xela
+https://usher.ttvnw.net/api/v2/channel/hls/canal__9.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiYjc2Y2FiNDktMTFiMC00MTk2LWExZTgtMjAzMjZjY2JlMjVhIiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL20udHdpdGNoLnR2L2NhbmFsX185In0%3D&allow_audio_only=true&allow_source=true&browser_family=chrome&browser_version=158.0&cdm=wv&device_model=25028RN03L&enable_score=true&fast_bread=true&include_unavailable=true&lang=es&multigroup_video=true&os_name=Android&os_version=15&p=7673963&platform=androidtv_web_tv&play_session_id=a1e73436483f4963bf70b1f134267d6b&player_backend=mediaplayer&player_version=1.59.0-rc.2&playlist_include_framerate=true&reassignments_supported=true&sig=2d86dc516bfd36b232c7d0756fa48313351d932e&supported_codecs=av1,h265,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22canal__9%22%2C%22channel_id%22%3A969961167%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%22ac2c2e938e6ab7a4%22%2C%22expires%22%3A1796270432%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22mobile_web%22%2C%22player_type%22%3A%22vertical%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2245.228.233.58%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%2C%22AUTHZ_GEO%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Globo HD" tvg-logo="https://www.teveglobo.live/_astro/teve-globo.1Wgvpp-I_1vK8O7.webp" group-title="✅ TV GUATEMALA ✅", TV Globo HD Xela 
 https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 5 Maya Tv
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxs2jnV8neUkSfF3SUhIAVtvNf_Rg8xBf_uFxzXrPv0Q&s=10" group-title="✅ TV GUATEMALA ✅",Canal 5 Maya Tv Guate
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 6 Panajachel Solola
-https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/chunklist_w1633061481_b2176000.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 84 Cristo Te Llama
+#EXTINF:-1 tvg-logo="https://www.panadish.com/images/canal6.jpeg" group-title="✅ TV GUATEMALA ✅",Canal 6 Panajachel Solola
+https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_e2e5ef117f484ddf811c2731a07f6b10~mv2.png/v1/fill/w_222,h_222,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/cristollama.png" group-title="✅ TV GUATEMALA ✅",Canal 84 Cristo Te Llama Rabinal Baja Verapaz
 https://cdn.streamhispanatv.net:3798/live/c84cristolive.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Cristo Tv
+#EXTINF:-1 tvg-logo="https://assets.teleon.tv/180_webp/cristo-tv.webp" group-title="✅ TV GUATEMALA ✅",Cristo Tv Xela
 https://tvstream.alojawebgt.net:3082/live/cristotvlive.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Jesus Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Jesus Tv Santa Rosa 
 https://cdn.streamhispanatv.net:3965/live/jesustvlive.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 30 Tv Bethel
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 30 Tv Bethel Guate
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Amigos Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Amigos Tv Chiquimula
 https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 33 Tv TUN
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 33 Tv TUN Guate 
 https://tvstream.alojawebgt.net:3289/live/tvtunlive.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza Nacional Guate
 https://ch1-c27.duin.dev/hls/3/stream.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza opcion 2 Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza opcion 2 Guate
 https://ch1-c27.duin.dev/hls/2/stream.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb3VudHJ5IjoiQlIiLCJjb250ZW50SWQiOiIyMTYyIiwidXNlcklkIjoiYW5vbjc2OTk3Njg3NDlmOTM3Mjk4OTI0ZWU4Mzg3NmQzZTEzNjUwN2IwZDljIiwiaXAiOiI0NS4yMjguMjM0LjQyIiwiZGV2aWNlSWQiOiI5ZjkzNzI5ODkyNGVlODM4NzZkM2UxMzY1MDdiMGQ5YyIsImp0aSI6ImVmN2Q5ZDY5LTBlODYtNGI5Yy04NjU5LWY4Zjc2YzIzYThlMyIsImNoYW5uZWwiOiJUViBDYW5hbCAxIiwiaWF0IjoxNzY5NDY0Nzg0LCJleHAiOjE3Njk0ODQ1ODR9.BW0EVj8Dw3AtmGvR4AfNEjOVn5R7BuGYD-eI7ogkP1I
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal 68 Espiritu Santo Y Fuego Tv
 https://stream.inliveserver.com:19360/8056/8056.m3u8
@@ -95,7 +95,7 @@ https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
 #EXTINF:-1 tvg-logo="https://icanlive.tv/pictures/peniel_ky_1780316230.png" group-title="✅ TV GUATEMALA ✅",Tv Peniel Kids Huehuetenango
 https://s.emisoras.tv:8081/penielkids/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 29 Nuevo Mundo TV  Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 29 Nuevo Mundo TV  Guate
 https://tvlatina.live:1936/8008/8008/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 12 TV Maya
 https://tv91.hostingnuclear.com:19360/telemaya/telemaya.m3u8
@@ -107,11 +107,11 @@ https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Tv Norte 
 https://cdn.streamhispanatv.net:3090/live/tvnortelive.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", La  Red TV Nacional
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", La  Red TV Guate
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/320806.ts
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal 9 Canal del Congreso Gt Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal 9 Canal del Congreso Gt Guate 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/310613.ts
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal USAC Nacional
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal USAC Guate
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/285302.ts
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Guatv
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/320805.ts
@@ -147,7 +147,7 @@ https://tv91.hostingnuclear.com:19360/telecosta/telecosta.m3u8
 https://tvstream.alojawebgt.net:3358/live/comoantestvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/L8F1DvkY/barbetv-santa-rosa.png" group-title="✅ TV GUATEMALA ✅",Barbe TV HD Santa Rosa
 https://cdn.streamhispanatv.net:3549/live/barbetvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/zv3CmB3D/aurora-media-films.png" group-title="✅ TV GUATEMALA ✅",Aurora Media Films Tv HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/zv3CmB3D/aurora-media-films.png" group-title="✅ TV GUATEMALA ✅",Aurora Media Films Tv HD Toto
 https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/CxLFq0rq/sil-tv-suchitepequez-en-vivo.png" group-title="✅ TV GUATEMALA ✅",SilTV HD
 https://183.giatvcdn.com/giatv/giatv-SilTvOnline/SilTvOnline/playlist.m3u8
@@ -159,7 +159,7 @@ https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
 http://45.228.234.62:8000/play/a00k/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_0be4b24274ac4d16b9da918e45a06a63~mv2.png" group-title="✅ TV GUATEMALA ✅",TV Doble C HD Escuintla
 https://cdn.streamhispanatv.net:3080/live/tvdobleclive.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/XvP9r4WP/totovision.png" group-title="✅ TV GUATEMALA ✅",Toto Visión HD
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/XvP9r4WP/totovision.png" group-title="✅ TV GUATEMALA ✅",Toto Visión HD Toto
 https://cdn.streamhispanatv.net:3652/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vHpRt6z8/Diseno-sin-titulo.png" group-title="✅ TV GUATEMALA ✅",TV Florencia HD Chimaltenango
 https://cdn.streamhispanatv.net:3819/live/tvflorecialive.m3u8
@@ -169,11 +169,11 @@ https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 https://cdn.streamhispanatv.net:3953/live/mastvtotolive.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_c684a5d4b6984567a144c3e651ac66ad~mv2.png" group-title="✅ TV GUATEMALA ✅", Imagen TV HD Totonicapan
 https://cdn.streamhispanatv.net:3587/live/imagentvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/RF2v2bmC/Diseno-sin-titulo(2).png" group-title="✅ TV GUATEMALA ✅", Luna TV HD Quetzaltenango
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RF2v2bmC/Diseno-sin-titulo(2).png" group-title="✅ TV GUATEMALA ✅", Luna TV HD Xela 
 https://cdn.streamhispanatv.net:3670/live/lunavisionlive.m3u8
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="✅ TV GUATEMALA ✅", TVO Quetzaltenango
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="✅ TV GUATEMALA ✅", TVO Xela 
 https://cdn.streamhispanatv.net:3989/live/tvolive.m3u8
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="✅ TV GUATEMALA ✅", Canal 3 Regional Quetzaltenango
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_a48b9d3c7577439cb57f4759aef99916~mv2.png" group-title="✅ TV GUATEMALA ✅", Canal 3 Regional Xela
 https://cdn.streamhispanatv.net:3833/live/canal3regionallive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="✅ TV GUATEMALA ✅", GTV HD Guatemala
 https://live.teve.pro/live/propetario-josue-montoya/index.m3u8?cookieCheck=1
@@ -181,7 +181,7 @@ https://live.teve.pro/live/propetario-josue-montoya/index.m3u8?cookieCheck=1
 https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6bdj2BV.jpg" group-title="✅ TV GUATEMALA ✅", Multivisión Canal 3
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mBNOSzl.png" group-title="✅ TV GUATEMALA ✅", Nim TV HD
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mBNOSzl.png" group-title="✅ TV GUATEMALA ✅", Nim TV HD Solola 
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YBgjytr2/Canal-Verapaz-TV-en-vivo.png" group-title="✅ TV GUATEMALA ✅", Verapaz TV HD 
 https://tvstream.alojawebgt.net:3960/live/verapaztvlive.m3u8
@@ -200,83 +200,83 @@ https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8
 http://45.5.118.152:8000/play/a09y/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 5 HD
 http://190.83.9.222:8000/play/ca016/index.m3u8
-#EXTINF:-1 tvg-id="CanalAntigua.gt" tvg-logo="https://i.imgur.com/edZjzbS.png" group-title="✅ TV GUATEMALA ✅",Canal Antigua SD 
+#EXTINF:-1 tvg-id="CanalAntigua.gt" tvg-logo="https://i.imgur.com/edZjzbS.png" group-title="✅ TV GUATEMALA ✅",Canal Antigua SD Guate
 http://181.119.177.253:8000/play/a03l/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.tvq.tv/assets/img/logo.png" group-title="✅ TV GUATEMALA ✅",Canal TVQ LIVE HD 
+#EXTINF:-1 tvg-logo="https://www.tvq.tv/assets/img/logo.png" group-title="✅ TV GUATEMALA ✅",Canal TVQ LIVE HD Guate
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Tv
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
 #EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Teleflix HD
 http://167.250.223.26:9998/play/a04r/index.m3u8
-#EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.TwgOEKeqbEeHsqxxxxrBYAHaHa?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Telecable Salcaja
+#EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.TwgOEKeqbEeHsqxxxxrBYAHaHa?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Telecable Salcaja Xela 
 http://186.33.61.182:8000/play/a05p/index.m3u8
-#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="✅ TV GUATEMALA ✅",World TV
+#EXTINF:-1 tvg-logo="https://gia.tv/streams/logo/212071.jpg?1788401700" group-title="✅ TV GUATEMALA ✅",World TV Guate 
 https://183.giatvcdn.com/giatv/giatv-worldtvgt/worldtvgt/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 2 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 2 TELEVISION CHICHICASTECA Quiche 
 http://45.5.118.152:8000/play/a06h/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 4 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 4 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a010/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 8 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 8 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06m/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 10 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 10 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06p/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 12 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 12 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06t/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 14 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 14 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a02w/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 17 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 17 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0cd/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 19 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 19 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a00z/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 21 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 21 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a07c/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 26 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 26 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06n/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 27 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 27 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a029/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 31 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 31 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06i/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 32 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 32 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08b/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 36 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 36 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08d/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 37 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 37 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a074/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 38 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 38 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06r/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 40 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 40 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a06y/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 50 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 50 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a042/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 56 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 56 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08z/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 57 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 57 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08i/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 70 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 70 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0ce/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 74 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 74 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0cf/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 75 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 75 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08j/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 80 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 80 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a07o/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 81 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 81 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08g/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 83 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 83 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0cn/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 86 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 86 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a08c/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 87 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 87 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a085/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 88 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 88 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0ch/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 91 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 91 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0ci/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 92 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 92 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0cj/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 94 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 94 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0ck/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 98 TELEVISION CHICHICASTECA
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 98 TELEVISION CHICHICASTECA Quiche
 http://45.5.118.152:8000/play/a0cl/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Sports
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/b08022c8-994e-468a-9d55-6e8450b4f397/index.m3u8
@@ -527,11 +527,11 @@ https://183.giatvcdn.com/giatv/giatv-NEOGOGOPLAYTVE/NEOGOGOPLAYTVE/playlist.m3u8
 https://master.tucableip.com/univalletv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvu.umsa.bo/documents/780216/12171558/Logo+TVU-Int.png/b67c9c61-7516-e38a-a425-72e61f3824c6?t=1751574228493" group-title="Bolivia", UMSA TVU La Paz
 https://edge.enhdtv.com/8190/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia", Unitel SCZ Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia",Unitel SCZ
 https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia", Unitel LPZ Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia",Unitel LPZ
 https://mdstrm.com/live-stream-playlist/6928b14aaa768aad947bf65d.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia", Unitel CBBA Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia",Unitel CBBA
 https://mdstrm.com/live-stream-playlist/691f2aeb5ac95d286c49af8d.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/B9wg1zj.png" group-title="Bolivia", Unitel TV HD
 https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
@@ -754,17 +754,17 @@ https://www.idealfm104-7.com/hls/0/stream.m3u8
 https://streaming.imagenfm105-1.com/hls/stream.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/KhNS8Dy/cropped-logoo-1.png" group-title="Costa Rica",Canal 1 HD Nacional
 https://vid.canal1cr.com:3424/multi_live/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Nn8BtH5.png" group-title="Costa Rica",Canal 2 Repretel HD  NacionalGeo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Nn8BtH5.png" group-title="Costa Rica",Canal 2 Repretel HD Nacional
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://d2hha8xu9trvi8.cloudfront.net/ts:abr.m3u8
-#EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Costa Rica",Canal 4 Repretel HD  NacionalGeo-BlockedOpc.1
+#EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Costa Rica",Canal 4 Repretel HD Nacional Opc.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://dlhn7gdemxofz.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Costa Rica",Canal 4 Repretel SD  NacionalOpc.2
 http://45.186.106.207:8000/play/a09t/index.m3u8
 #EXTINF:-1 tvg-id="Canal4.cr" tvg-logo="https://i.imgur.com/5arZEgO.png" group-title="Costa Rica",Canal 4 Repretel SD  NacionalOpc.3
 http://45.228.234.62:8000/play/a04w/index.m3u8
-#EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="Costa Rica",Canal 6 Repretel HD NacionalGeo-BlockedOpc.1
+#EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="Costa Rica",Canal 6 Repretel HD Nacional Opc.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://d3xpfoln9sj56.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="Canal6.cr" tvg-logo="https://i.imgur.com/nfKJftW.png" group-title="Costa Rica",Canal 6 Repretel SD NacionalOpc.2
@@ -777,7 +777,7 @@ http://190.61.101.11:7050/play/a07t/index.m3u8?hls
 https://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d65445.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TO6WQbW.png" group-title="Costa Rica",Canal 10 HD Nacional
 https://acceso.mediosdecostarica.com:3417/hybrid/play.m3u8
-#EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="Costa Rica",Canal 11 Repretel HD NacionalGeo-BlockedOpc.1
+#EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="Costa Rica",Canal 11 Repretel HD Nacional Opc.1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://d3mstgwjcwqz1y.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="Canal11.cr" tvg-logo="https://i.ibb.co/39Z9cyWd/Repretel-11-logo.png" group-title="Costa Rica",Canal 11 Repretel SD NacionalOpc.2
@@ -956,9 +956,9 @@ http://181.143.237.211:85/tsfile/live/1089_1.m3u8?key=txiptv&playlive=1&authid=0
 https://play.cdn.enetres.net/6E5C615AA5FF4123ACAF0DAB57B7B8DC021/022/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/YQUK4wO.png" group-title="Colombia", UMC TV HD Nacional
 https://streaming5.globalhostla.com/rtplive/unamirad/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia", Señal Colombia Nacional Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/Y9x16vl.png" group-title="Colombia",Señal Colombia Nacional
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Colombia", Canal Institucional Nacional Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/hqfQVrU.png" group-title="Colombia",Canal Institucional Nacional
 https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="Colombia", Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
@@ -972,9 +972,9 @@ https://players.intermediahost.co/api/hls-proxy/?channel=colombia-extremo
 https://stmv3.voxtvhd.com.br/conex2/conex2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/peOIG1F.png" group-title="Colombia", Canal 8 TV+ HD  Cundinamarca
 https://movil.ejeserver.com/live/canal8tv.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.colombia.com/canales/canal-capital-3233-th.jpg" group-title="Colombia",Canal Capital Geo-Blocked
+#EXTINF:-1 tvg-logo="https://cdn.colombia.com/canales/canal-capital-3233-th.jpg" group-title="Colombia",Canal Capital
 https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia", Teleantioquia HD Antioquia / Regional Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia",Teleantioquia HD Antioquia / Regional
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160
 https://liveingesta118.cdnmedia.tv/teleantioquialive/smil:dvrlive.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia", Teleantioquia HD Antioquia / Regional Opc.2
@@ -1098,7 +1098,7 @@ http://181.224.255.210:8001/play/a0r4/index.m3u8?hls
 https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mZkW342.png" group-title="Ecuador", Manavisión SD  Manabí
 https://play.once.net.ec/play/Ily2oYdd3E1fi9wK2zORoRovFU9P5xM0g3CNVK2MT0M/.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="Ecuador", VitoTVO HD Guayas Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="Ecuador",VitoTVO HD Guayas
 http://iptv.vitotvo.video.makrodigital.com:8081/vitotvo/iptv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/QoJ2gD0.png" group-title="Ecuador", VitoTVO HD Guayas Opc.2
 http://205.235.6.29:8000/play/a0z2/index.m3u8?hls
@@ -1106,7 +1106,7 @@ http://205.235.6.29:8000/play/a0z2/index.m3u8?hls
 https://revo2.discovr.now/majestadtv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nDRVsIc.png" group-title="Ecuador", Educa TV HD Nacional
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" group-title="Ecuador", KCHTV HD Guayas Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CwQmZm7.jpeg" group-title="Ecuador",KCHTV HD Guayas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.kchtv.com/
@@ -1303,9 +1303,9 @@ http://38.7.197.119:4000/play/a01a/index.m3u8
 http://38.3.162.3:18009/play/a08r/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/nJOVM6e.png" group-title="Chile", La Red 2 HD NacionalOpc.2
 http://38.7.197.119:4000/play/a01b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD
 https://redirector.dps.live/hls/chv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD Geo-BlockedOpc.2
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD Opc.2
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión HD Opc.3
 http://181.78.79.131:8000/play/a0r0
@@ -1313,9 +1313,9 @@ http://181.78.79.131:8000/play/a0r0
 http://205.235.6.29:8000/play/a10w/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión SD NacionalOpc.5
 http://181.79.87.130:8000/play/a0cy/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión Deportes Nacional Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="Chile",ChileVisión Deportes Nacional
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chvdeportes/chvdeportes.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD NacionalGeo-Blocked
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD Nacional
 https://redirector.dps.live/hls/13cl/playlist.m3u8?ChileTv
 #EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD NacionalOpc.2
 http://201.240.104.137:8000/play/trece/index.m3u8
@@ -1391,7 +1391,7 @@ https://v2.tustreaming.cl/chilechannel/index.m3u8
 https://tv.ulagos.cl/web/live.m3u8
 #EXTINF:-1 tvg-logo="https://tse2.mm.bing.net/th/id/OIP.dm_SwP1-1qzO5fHy1UZT7AHaHa?r=0&pid=Api" group-title="Chile",Panoramica Informativa Aysen
 https://origin-cl.xtreamcast.co/panoramicatv/panoramicatv/playlist.m3u8
-#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD Geo-Blocked
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.mitelefe.com/
@@ -1400,7 +1400,7 @@ https://telefe.argtelemax.workers.dev/
 https://m3u.tvcluboficial.com/free/ReachBot/Kip/874.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Buenos Aires HD 
 http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8
-#EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Rosario HD Dailymotion Argentina Geo-Blocked
+#EXTINF:-1 tvg-id="TelefeRosario.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe Rosario HD Dailymotion Argentina
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://rosario.mitelefe.com/telefe-rosario-en-vivo
 https://www.dailymotion.com/video/xaekt76
@@ -1428,7 +1428,7 @@ https://5cd577a3dd8ec.streamlock.net/CANAL4/smil:CANAL4.smil/playlist.m3u8
 https://stream.arcast.com.ar/canal5picotruncado/canal5picotruncado/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mSn7ACs.png" group-title="Argentina", 5TV Corrientes Corrientes
 http://www.coninfo.net:1935/tvcinco/live1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="Argentina", Canal 7 Neuquén NeuquénGeo-Blocked
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png" group-title="Argentina",Canal 7 Neuquén Neuquén
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://www.c7neuquen.com.ar/
 https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8
@@ -1441,13 +1441,13 @@ https://stream.arcast.live/canal7jujuy/ngrp:canal7jujuy_all/playlist.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.elocho.tv/el-ocho-en-vivo
 https://g2.mc-hor.transport.edge-access.net/a05/ngrp:elochotv-100168_all/Playlist.m3u8?sense=true
-#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve HD Geo-Blocked
+#EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve HD
 http://15.204.246.24:8080/elnueveHD/index.m3u8
 #EXTINF:-1 tvg-id="ELNueve.ar" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina", El Nueve SD Opc.2
 http://m3u.tvcluboficial.com/free/ReachBot/Kip/353.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza HD Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza HD
 https://unlimited1-saopaulo.dps.live/televidaar/livestream1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza SD Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JUtAzg4.png" group-title="Argentina",Canal 9 Tele Vida Mendoza SD
 https://unlimited1-saopaulo.dps.live/televidaar/livestream2/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jX0lqy3.png" group-title="Argentina",Canal 9 Multivision Federal
 https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
@@ -1500,7 +1500,7 @@ https://edge.enhdtv.com/litustv/index.m3u8
 https://panel.host-live.com:19360/8012/8012.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",Tele Posadas
 https://iptv.ixfo.com.ar:30443/live/TelePosadasTv/playlist.m3u8
-#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR Geo-Blocked
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR
 http://181.209.105.115:2525/play/cinear/index.m3u8
 #EXTINF:-1 tvg-id="CineAr.ar" tvg-logo="https://i.imgur.com/88MVgwX.png" group-title="Argentina",CineAR Opc.2
 http://200.50.155.180:8010/play/a0h12/index.m3u8
@@ -1510,7 +1510,7 @@ https://tv.mitvparaguay.com/hls?id=snt
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/113.m3u8
 #EXTINF:-1 tvg-id="SNT.py" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/SNT_LOGO.jpg" group-title="Paraguay",SNT Paraguay HD Opc.3
 http://45.170.130.224:8000/play/a013/index.m3u8
-#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD Geo-Blocked
+#EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD
 https://zn1tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-id="Telefuturo.py" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="Paraguay",Telefuturo Paraguay HD 
 https://rds3tf.desdeparaguay.net/telefuturo/telefuturo_py_alta/chunks.m3u8?admin=tvaccion
@@ -1542,7 +1542,7 @@ https://rds3tf.desdeparaguay.net/monumentaltv/monumentaltv_int_baja/playlist.m3u
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vnIkhRO.png" group-title="Paraguay" ,Nanduti HD
 #EXTVLCOPT:http-referrer=https://nanduti.com.py/nanduti-tv
 https://nanduti.b-cdn.net/nandutiam.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay" ,NPY HD Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay" ,NPY HD
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/
 https://copacogen.desdeparaguay.net/npy/npy_py_alta/playlist.m3u8?admin=tvaccion
 #EXTINF:-1 tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="Paraguay" ,NPY HD Opc.2
@@ -1558,7 +1558,7 @@ https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
 https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/No9YzNC.png" group-title="Paraguay" ,Union TV
 https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
-#EXTINF:-1 tvg-id="C9N.py" tvg-logo="https://i.imgur.com/iXkwP31.png" group-title="Paraguay" ,C9N HD Geo-blocked
+#EXTINF:-1 tvg-id="C9N.py" tvg-logo="https://i.imgur.com/iXkwP31.png" group-title="Paraguay" ,C9N HD
 https://d174axghh54kh0.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-id="C9N.py" tvg-logo="https://i.imgur.com/iXkwP31.png" group-title="Paraguay" ,C9N HD Opc.2
 http://181.79.87.130:8000/play/a0c1/index.m3u8
@@ -1624,7 +1624,7 @@ https://ds.tvabierta.net/memfs/efab0d97-68d8-414e-8cdc-23d539b09944.m3u8
 https://stream.elseis.do/canal6/live_1080.m3u8 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD 
 https://hls.tvabierta.net/hls/007.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD Geo-Blocked
+#EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Antena 7 SD
 https://d3gie3ig6argu.cloudfront.net/ts:abr.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/zKWFgeQ.png" group-title="República Dominicana",Telemedios 8 SD
 https://hls.tvabierta.net/hls/008.m3u8
@@ -1739,7 +1739,7 @@ https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.coolstreaming.us/img/ch/image41617944976.jpg" group-title="Venezuela", Globo Vision
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="Venezuela", TeleVen TV Geo-Blocked
+#EXTINF:-1 tvg-logo="" group-title="Venezuela",TeleVen TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
 #EXTVLCOPT:http-referrer=https://app.televen.com/player/live?channelId=20000841&categoryId=0&channelNumber=1&featured=true
 https://televen.streampool.net/10255/dvr/hls/televentrx/playlist.m3u8
@@ -1788,7 +1788,7 @@ https://ztnr.rtve.es/ztnr/5473142.m3u8
 https://ztnr.rtve.es/ztnr/4952053.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/elpais/picture?width=200&height=200" group-title="España",El País
 https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
-#EXTINF:-1 tvg-id="Teledeporte.es" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" group-title="España" tvg-name="Teledeporte",Teledeporte Geo-Blocked
+#EXTINF:-1 tvg-id="Teledeporte.es" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" group-title="España" tvg-name="Teledeporte",Teledeporte
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 #EXTINF:-1 tvg-id="Teledeporte.es" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" group-title="España" tvg-name="Teledeporte",Teledeporte Opc.2
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601
@@ -1809,31 +1809,31 @@ https://hola-play-2108fd06-86d4-44e8-9867-c35b4895a1c1-es.fast.rakuten.tv/v1/mas
 https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/26af5488cda642ed2eddd27a6328c93b9c03e9181b9d0a825147a7d978e69202.m3u8
 #EXTINF:-1 tvg-id="CanalSurAndalucia.es" tvg-logo="https://graph.facebook.com/canalsurradioytv/picture?width=200&height=200" group-title="España",Canal Sur Andalucía Opc.2
 https://dfk2a268yviz9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ddiii1m6jt6of/CanalSurAndaluciaES.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Conciertos Radio 3 RTVEGeo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Conciertos Radio 3 RTVE
 https://ztnr.rtve.es/ztnr/6924117.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Cuéntame RTVEGeo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Cuéntame RTVE
 https://ztnr.rtve.es/ztnr/6909843.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",La promesa RTVEGeo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",La promesa RTVE
 https://ztnr.rtve.es/ztnr/2472039.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",La Revuelta RTVEGeo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",La Revuelta RTVE
 https://ztnr.rtve.es/ztnr/16464388.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Somos Cine RTVEGeo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Somos Cine RTVE
 https://ztnr.rtve.es/ztnr/6909845.m3u8
-#EXTINF:-1 tvg-id="CanalCocina.es" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Cocina RTVEGeo-blocked
+#EXTINF:-1 tvg-id="CanalCocina.es" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Cocina RTVE
 https://ztnr.rtve.es/ztnr/16656232.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Al cielo con ella RTVEGeo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",Al cielo con ella RTVE
 https://ztnr.rtve.es/ztnr/16862827.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",San Fermín RTVEGeo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",San Fermín RTVE
 https://ztnr.rtve.es/ztnr/16641913.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",En Play RTVEGeo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="España",En Play RTVE
 https://ztnr.rtve.es/ztnr/17017351.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" group-title="España",Radio NacionalGeo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/radionacionalrne/picture?width=200&height=200" group-title="España",Radio Nacional
 https://ztnr.rtve.es/ztnr/6982891.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/radio3/picture?width=200&height=200" group-title="España" ,Radio 3 Geo-blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/radio3/picture?width=200&height=200" group-title="España" ,Radio 3
 https://ztnr.rtve.es/ztnr/6982918.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/Radio4RNE/picture?width=200&height=200" group-title="España",Ràdio 4 Geo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/Radio4RNE/picture?width=200&height=200" group-title="España",Ràdio 4
 https://ztnr.rtve.es/ztnr/6982935.m3u8
-#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1405097207339028480/H7nP_7Ti_200x200.jpg" group-title="España",Radio 5 Geo-blocked
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1405097207339028480/H7nP_7Ti_200x200.jpg" group-title="España",Radio 5
 https://ztnr.rtve.es/ztnr/6982917.m3u8
 #EXTINF:-1 tvg-logo="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/nf_3.jpg" group-title="España", Cuéntame cómo pasó Nacional
 https://d20rtuj9lomnbi.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-j8rzuh15ncdea/Cuentamecomopaso_GB.m3u8
@@ -2026,9 +2026,9 @@ https://cloud.streamingconnect.tv/hls/anove/anove.m3u8
 https://5caf24a595d94.streamlock.net:1937/8110/8110/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/cocinafamiliarjr/picture?width=200&height=200" group-title="España",Cocina Familiar La Rioja
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16114
-#EXTINF:-1 tvg-id="ETB1.es" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España",ETB 1 Geo-Blocked País Vasco
+#EXTINF:-1 tvg-id="ETB1.es" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España",ETB 1 País Vasco
 https://cdn1.etbon.eus/etb1/index.m3u8
-#EXTINF:-1 tvg-id="ETB2.es" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España",ETB 2 Geo-Blocked País Vasco
+#EXTINF:-1 tvg-id="ETB2.es" tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España",ETB 2 País Vasco
 https://cdn1.etbon.eus/etb2/index.m3u8
 #EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/GUW-ipQpsCCLhoJwWarfUDYO_vr3-5rpxhfipNSHAAvlaaWdfBwdUtVVUzs3PPyQzrSBVepKSqPzNAwDHvljII0=w200" group-title="España",ETB1 ON País Vasco
 https://cdn1.etbon.eus/etb1on/index.m3u8
@@ -2036,7 +2036,7 @@ https://cdn1.etbon.eus/etb1on/index.m3u8
 https://cdn1.etbon.eus/etb2on/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España",ETB Eventos 1 País Vasco
 https://cdn1.etbon.eus/oc1/index.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España" tvg-name="ETB Eventos 2",ETB Eventos 2 Geo-Blocked País Vasco
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/eitb/picture?width=200&height=200" group-title="España" tvg-name="ETB Eventos 2",ETB Eventos 2 País Vasco
 https://cdn1.etbon.eus/oc2/index.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/HamaikaTb/picture?width=200&height=200" group-title="España",Hamaika TV País Vasco
 https://cdn3.wowza.com/1/RERMR282dnU5eE5Z/OHY0dVFs/hls/live/playlist.m3u8
@@ -2050,9 +2050,9 @@ https://streaming.gitb.eus/hls/z.m3u8
 https://streaming.28kanala.eus/hls/z.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/urolatelebista/picture?width=200&height=200" group-title="España",Urola TB País Vasco
 https://5940924978228.streamlock.net/j_Directo2/j_Directo2/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/tveInternacional/picture?width=200&height=200" group-title="España",TVE Int. Europa Geo-Blocked
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tveInternacional/picture?width=200&height=200" group-title="España",TVE Int. Europa
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_dvr_1080.m3u8
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/tveInternacional/picture?width=200&height=200" group-title="España",TVE Int. Europa Geo-BlockedOpc.2
+#EXTINF:-1 tvg-logo="https://graph.facebook.com/tveInternacional/picture?width=200&height=200" group-title="España",TVE Int. Europa Opc.2
 https://rtvelivestream.rtve.es/rtvesec/int/tvei_eu_main_dvr.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/IslasCanariasTelevision/picture?width=200&height=200" group-title="España",Islas Canarias TV Int. Europa
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=17089&live=1
