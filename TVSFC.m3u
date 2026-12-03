@@ -37,7 +37,7 @@ https://guastream.com:3905/stream/play.m3u8
 http://179.60.224.196:8000/play/a0e2/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/BtGK7iZ.png" group-title="✅ TV GUATEMALA ✅",A+ Guate HD Opc.2 Nacional 
 http://181.119.177.253:8000/play/a05d/index.m3u8
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TV Azteca Guate HD" tvg-logo="https://nubedeappskings.vip/logos/storage/aztecaguate.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate HD Nacional 
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TV Azteca Guate HD" tvg-logo="https://tvaztecaguate.com/wp-content/uploads/2022/02/Tv-Azteca-Guate.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate HD Nacional 
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338863
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Nacional 
 http://45.5.118.152:8000/play/a03v/index.m3u8
@@ -55,8 +55,6 @@ http://190.61.101.11:7050/play/a088/index.m3u8?hls
 http://45.5.118.152:8000/play/a0c0/index.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Globo HD" tvg-logo="https://www.teveglobo.live/_astro/teve-globo.1Wgvpp-I_1vK8O7.webp" group-title="✅ TV GUATEMALA ✅", TV Globo HD Xela 
 https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 4 Ixil
-https://cdn.streamhispanatv.net:3622/live/canalixillive.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 5 Maya Tv
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 6 Panajachel Solola
@@ -193,7 +191,7 @@ https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
 https://cdn.streamhispanatv.net:3059/live/canal26quezadalive.m3u8
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_79bb351050ce4760941788c17a1fc501~mv2.png" group-title="✅ TV GUATEMALA ✅",Canal 26 Cono Sur TV HD Jutiapa
 https://cdn.streamhispanatv.net:3831/live/conosurlive.m3u8
-#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_478125fc36054fb597e5329c10727317~mv2.png" group-title="✅ TV GUATEMALA ✅",Canal 4 Ixíl HD Quiche
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/7acae1_478125fc36054fb597e5329c10727317~mv2.png" group-title="✅ TV GUATEMALA ✅",Canal 4 Ixil HD Quiche
 https://cdn.streamhispanatv.net:3622/live/canalixillive.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/3JsnWj8k/Diseno-sin-titulo(5).png" group-title="✅ TV GUATEMALA ✅",Canal 6 SD Panajachel
 #EXTVLCOPT:http-referrer=https://www.panadish.com/canal6.html
