@@ -45,6 +45,8 @@ http://45.5.118.152:8000/play/a03v/index.m3u8
 http://190.61.101.11:7050/play/a06v/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.3
 http://181.119.177.253:8000/play/a03m/index.m3u8
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Guatevision HD" tvg-logo="https://nubedeappskings.vip/logos/storage/guatevision.png" group-title="✅ TV GUATEMALA ✅",Guatevision FHD
+https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8?_=1794933327372&dnt=true&dual_render=1&player=69f948387c9694d4da443389&uid=CNk3q34oJelnY8MH4Lm7BQMkAT6zdNOb&sid=bON0Ji2t0cu5ywY5u9MsLENdCMZRtX0g&pid=ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj&an=lightning-player&at=web-app&av=v1.0.122&sc=0&ref=mdstrm.com&res=360x820&ext_pb=0&CMCD=cid%3D%2269f8df22a762c9b1ab3eabca%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj%22%2Csu
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión HD 
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión SD Opc.2
