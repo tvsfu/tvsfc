@@ -11,8 +11,8 @@ https://guastream.com:3695/stream/play.m3u8
 http://181.119.177.253:8000/play/a03n/index.m3u8
 #EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="✅ TV GUATEMALA ✅",Canal 7 Televisiete SD Opc.3
 http://45.5.118.152:8000/play/a03w/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.coatevision.com/LogoCoatevisionChico.png" group-title="✅ TV GUATEMALA ✅",Canal 9 Coatevision Twitch
-https://www.twitch.tv/canal__9
+#EXTINF:-1 tvg-logo="https://www.coatevision.com/LogoCoatevisionChico.png" group-title="✅ TV GUATEMALA ✅",Canal 9 Coatevision
+https://usher.ttvnw.net/api/channel/hls/canal__9.m3u8?acmb=eyJBcHBWZXJzaW9uIjoiYjc2Y2FiNDktMTFiMC00MTk2LWExZTgtMjAzMjZjY2JlMjVhIiwiQ2xpZW50QXBwIjoidHdpbGlnaHQiLCJVUkwiOiJodHRwczovL3BsYXllci50d2l0Y2gudHYvIn0%3D&allow_source=true&browser_family=chrome&browser_version=158.0&cdm=wv&device_model=25028RN03L&enable_score=true&fast_bread=true&include_unavailable=true&lang=es&os_name=Android&os_version=15&p=1892714&parent_domains=twitchplayer&platform=androidtv_web_tv&play_session_id=c5fe892e9a704cada3bb5ef48d265611&player_backend=mediaplayer&player_version=1.59.0-rc.2&playlist_include_framerate=true&reassignments_supported=true&sig=eac1bc9a72590c33fc3859e1a1258b53bfb79925&supported_codecs=av1,h265,h264&token=%7B%22adblock%22%3Afalse%2C%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22blackout_enabled%22%3Afalse%2C%22channel%22%3A%22canal__9%22%2C%22channel_id%22%3A969961167%2C%22chansub%22%3A%7B%22restricted_bitrates%22%3A%5B%5D%2C%22view_until%22%3A1924905600%7D%2C%22ci_gb%22%3Afalse%2C%22geoblock_reason%22%3A%22%22%2C%22device_id%22%3A%22ac2c2e938e6ab7a4%22%2C%22expires%22%3A1796268570%2C%22extended_history_allowed%22%3Afalse%2C%22game%22%3A%22%22%2C%22hide_ads%22%3Afalse%2C%22https_required%22%3Atrue%2C%22mature%22%3Afalse%2C%22notification_id%22%3Anull%2C%22partner%22%3Afalse%2C%22platform%22%3A%22mobile_web%22%2C%22player_type%22%3A%22embed%22%2C%22private%22%3A%7B%22allowed_to_view%22%3Atrue%7D%2C%22privileged%22%3Afalse%2C%22role%22%3A%22%22%2C%22server_ads%22%3Atrue%2C%22show_ads%22%3Atrue%2C%22subscriber%22%3Afalse%2C%22turbo%22%3Afalse%2C%22user_id%22%3Anull%2C%22user_ip%22%3A%2245.228.233.58%22%2C%22version%22%3A3%2C%22maximum_resolution%22%3A%22FULL_HD%22%2C%22maximum_video_bitrate_kbps%22%3A12500%2C%22maximum_resolution_reasons%22%3A%7B%22QUAD_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%5D%2C%22ULTRA_HD%22%3A%5B%22AUTHZ_NOT_LOGGED_IN%22%2C%22AUTHZ_GEO%22%5D%7D%2C%22maximum_video_bitrate_kbps_reasons%22%3A%5B%22AUTHZ_DISALLOWED_BITRATE%22%5D%7D&transcode_mode=cbr_v1
 #EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Nacional
 http://181.119.177.253:8000/play/a034/index.m3u8
 #EXTINF:-1 tvg-id="Canal11-Teleonce.gt" tvg-logo="https://i.imgur.com/nmlBLpI.png" group-title="✅ TV GUATEMALA ✅",Canal 11 SD  Nacional Opc.2
@@ -45,7 +45,7 @@ http://45.5.118.152:8000/play/a03v/index.m3u8
 http://190.61.101.11:7050/play/a06v/index.m3u8?hls
 #EXTINF:-1 tvg-logo="https://i.imgur.com/UJhQoUK.png" group-title="✅ TV GUATEMALA ✅",TV Azteca Guate SD Opc.3
 http://181.119.177.253:8000/play/a03m/index.m3u8
-#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Guatevision HD" tvg-logo="https://nubedeappskings.vip/logos/storage/guatevision.png" group-title="✅ TV GUATEMALA ✅",Guatevision FHD
+#EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Guatevision HD" tvg-logo="https://prensalibre-com-develop.go-vip.co/guatevision/wp-content/uploads/sites/2/2026/04/Diseno-sin-titulo.png?quality=82" group-title="✅ TV GUATEMALA ✅",Guatevision FHD
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8?_=1794933327372&dnt=true&dual_render=1&player=69f948387c9694d4da443389&uid=CNk3q34oJelnY8MH4Lm7BQMkAT6zdNOb&sid=bON0Ji2t0cu5ywY5u9MsLENdCMZRtX0g&pid=ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj&an=lightning-player&at=web-app&av=v1.0.122&sc=0&ref=mdstrm.com&res=360x820&ext_pb=0&CMCD=cid%3D%2269f8df22a762c9b1ab3eabca%22%2Cmtp%3D500%2Cot%3Dm%2Csf%3Dh%2Csid%3D%22ReD8u2pgSiwGQPkFiyrAmkwbdQ3ioCTj%22%2Csu
 #EXTINF:-1 tvg-id="Guatevision.gt" tvg-logo="https://i.imgur.com/mbmHPnO.png" group-title="✅ TV GUATEMALA ✅",Guatevisión HD 
 https://mdstrm.com/live-stream-playlist/69f8df22a762c9b1ab3eabca.m3u8
@@ -55,89 +55,89 @@ http://190.61.101.11:7050/play/a088/index.m3u8?hls
 http://45.5.118.152:8000/play/a0c0/index.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Globo HD" tvg-logo="https://www.teveglobo.live/_astro/teve-globo.1Wgvpp-I_1vK8O7.webp" group-title="✅ TV GUATEMALA ✅", TV Globo HD Xela 
 https://183.giatvcdn.com/giatv/giatv-tevegloboxela/tevegloboxela/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 4 Ixíl
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 4 Ixíl
 https://cdn.streamhispanatv.net:3622/live/canalixillive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 5 Maya Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 5 Maya Tv
 https://5ca9af4645e15.streamlock.net/mayas/videomayas/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 6 Panajachel Solola
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 6 Panajachel Solola
 https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/chunklist_w1633061481_b2176000.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 84 Cristo Te Llama
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 84 Cristo Te Llama
 https://cdn.streamhispanatv.net:3798/live/c84cristolive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Cristo Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Cristo Tv
 https://tvstream.alojawebgt.net:3082/live/cristotvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 98 Jesus Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Jesus Tv
 https://cdn.streamhispanatv.net:3965/live/jesustvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 30 Tv Bethel
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 30 Tv Bethel
 https://s.emisoras.tv:8081/canal30tvbethel/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 98 Amigos Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 98 Amigos Tv
 https://antmedia.cablevisionrobles.com:5443/LiveApp/streams/CqwAgRagMvBNYN8c1731608980342.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 33 Tv TUN
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 33 Tv TUN
 https://tvstream.alojawebgt.net:3289/live/tvtunlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza Nacional 
 https://ch1-c27.duin.dev/hls/3/stream.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza opcion 2 Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 27 El Canal De La Esperanza opcion 2 Nacional 
 https://ch1-c27.duin.dev/hls/2/stream.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb3VudHJ5IjoiQlIiLCJjb250ZW50SWQiOiIyMTYyIiwidXNlcklkIjoiYW5vbjc2OTk3Njg3NDlmOTM3Mjk4OTI0ZWU4Mzg3NmQzZTEzNjUwN2IwZDljIiwiaXAiOiI0NS4yMjguMjM0LjQyIiwiZGV2aWNlSWQiOiI5ZjkzNzI5ODkyNGVlODM4NzZkM2UxMzY1MDdiMGQ5YyIsImp0aSI6ImVmN2Q5ZDY5LTBlODYtNGI5Yy04NjU5LWY4Zjc2YzIzYThlMyIsImNoYW5uZWwiOiJUViBDYW5hbCAxIiwiaWF0IjoxNzY5NDY0Nzg0LCJleHAiOjE3Njk0ODQ1ODR9.BW0EVj8Dw3AtmGvR4AfNEjOVn5R7BuGYD-eI7ogkP1I
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Canal 68 Espiritu Santo Y Fuego Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal 68 Espiritu Santo Y Fuego Tv
 https://stream.inliveserver.com:19360/8056/8056.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Cielo Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Cielo Tv
 https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Jubilo Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Jubilo Tv
 http://173.249.60.54/hls/jubilotv.m3u8#b39ed6ad6e6719436334ed68a8cb30968e4a261a6e8bda1f87ae40b44cedb10d
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Uncion TV
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Uncion TV
 https://ia.cpustream.com/unciontv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Radio Coatan Canal 21
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Radio Coatan Canal 21
 https://s2.tvdatta.com:3112/hybrid/play.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Zoe Visión Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Zoe Visión Tv
 https://tvdatta.com:3508/live/zoevisiontvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Iglesia del camino
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Iglesia del camino
 http://streamingcontrol.com:1935/ectv/ectv/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Peniel Biblia Abierta Tv Huehuetenango 
+#EXTINF:-1tvg-logo=""  group-title="✅ TV GUATEMALA ✅",Peniel Biblia Abierta Tv Huehuetenango 
 https://s.emisoras.tv:8081/penielbibliaabierta/index.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Peniel Musical (hd)" tvg-logo="https://nubedeappskings.vip/logos/storage/peniel.png" group-title="✅ TV GUATEMALA ✅",Peniel Musical HD Huehuetenango
 https://s.emisoras.tv:8081/penielmusical/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Tv Peniel Kids Huehuetenango
+#EXTINF:-1 tvg-logo="https://icanlive.tv/pictures/peniel_ky_1780316230.png" group-title="✅ TV GUATEMALA ✅",Tv Peniel Kids Huehuetenango
 https://s.emisoras.tv:8081/penielkids/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 29 Nuevo Mundo TV  Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 29 Nuevo Mundo TV  Nacional 
 https://tvlatina.live:1936/8008/8008/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Canal 12 TV Maya
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 12 TV Maya
 https://tv91.hostingnuclear.com:19360/telemaya/telemaya.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Maxivisión Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Maxivisión Tv
 https://video03.logicahost.com.br/maxivisiontv/maxivisiontv/playlist.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Multivision Sports
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Multivision Sports
 https://stream.digitalgt.com:3605/live/multivisionsportslive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Visión Tv Solola
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Visión Tv Solola
 https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Tv Norte 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Tv Norte 
 https://cdn.streamhispanatv.net:3090/live/tvnortelive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", La  Red TV Nacional
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", La  Red TV Nacional
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/320806.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Canal 9 Canal del Congreso Gt Nacional 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal 9 Canal del Congreso Gt Nacional 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/310613.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Canal USAC Nacional
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Canal USAC Nacional
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/285302.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Guatv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Guatv
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/320805.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Guatv HD
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Guatv HD
 https://stream.castr.com/6a6b6a5aa395248409704102/live_0be585b08c3611f1bf789b5cb219835e/index.fmp4.m3u
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", La Voz De Toto 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", La Voz De Toto 
 https://enmicanaldetv.transmitimosenvivo.com:3826/live/lavozdetotolive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Imagen Guatemala 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Imagen Guatemala 
 https://live.tvcontrolcp.com:1936/tvnitelevision/tvnitelevision/chunklist_w796343196.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", La Cumbre Tv San Marcos 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", La Cumbre Tv San Marcos 
 https://live20.bozztv.com/giatv/giatv-lapreferida/lapreferida/chunks.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Canal 100 Chinique (hd)" tvg-logo="https://nubedeappskings.vip/logos/storage/chinique.png" group-title="✅ TV GUATEMALA ✅",Canal 100 Chinique hd
 https://live20.bozztv.com/giatv/giatv-chinique100tvenvivo/chinique100tvenvivo/playlist.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Canal Maxivisión TV (hd)" tvg-logo="https://nubedeappskings.vip/logos/storage/maxivision.png" group-title="✅ TV GUATEMALA ✅",Canal Maxivisión TV hd
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338884
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",TDS Solola
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TDS Solola
 https://lbgo.bozztv.com/ssh101/ssh101/tdssololagt/chunks.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Buzzertv Totonicapan
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Buzzertv Totonicapan
 https://tvstream.alojawebgt.net:3434/live/buzzertvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", 502 Visión Maya Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", 502 Visión Maya Tv
 https://cdn.streamhispanatv.net:3114/live/vmayatvlive.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Cariñosa Tv Canal 9
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Cariñosa Tv Canal 9
 https://live.carinosatv.com/canal/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Mas Tv Nacional
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Mas Tv Nacional
 https://cdn.streamhispanatv.net:3011/live/mastvgtlive.m3u8
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="Canal 9 Tolimán (hd)" tvg-logo="https://nubedeappskings.vip/logos/storage/toliman.png" group-title="✅ TV GUATEMALA ✅",Canal 9 Tolimán hd
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338872
@@ -206,7 +206,7 @@ http://190.83.9.222:8000/play/ca016/index.m3u8
 http://181.119.177.253:8000/play/a03l/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvq.tv/assets/img/logo.png" group-title="✅ TV GUATEMALA ✅",Canal TVQ LIVE HD 
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",TVQ Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Tv
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
 #EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Teleflix HD
 http://167.250.223.26:9998/play/a04r/index.m3u8
@@ -280,27 +280,27 @@ http://45.5.118.152:8000/play/a0cj/index.m3u8
 http://45.5.118.152:8000/play/a0ck/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",CANAL 98 TELEVISION CHICHICASTECA
 http://45.5.118.152:8000/play/a0cl/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",TVQ Sports
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Sports
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/b08022c8-994e-468a-9d55-6e8450b4f397/index.m3u8
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Claro sports Gt HD
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Claro sports Gt HD
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/451.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Claro Sports Gt 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Claro Sports Gt 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/452.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TIGO Sports HD" tvg-logo="https://nubedeappskings.vip/logos/storage/tigogtm.png" group-title="✅ TV GUATEMALA ✅",Fox Guatemala 
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338885
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/287595.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 1
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 1
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/112178.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 2
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 2
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/112179.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 3
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Fox Guatemala HD 3
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/141531.ts
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TIGO Sports (guatemala) HD" tvg-logo="https://nubedeappskings.vip/logos/storage/amigos.png" group-title="✅ TV GUATEMALA ✅", Fox Guatemala 
 http://vip-kings-cr-tv.vip:2095/Leonel61/LU581526024/1338864
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Claro Fox Guatemala 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Claro Fox Guatemala 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/371671.ts
-#EXTINF:-1 group-title="✅ TV GUATEMALA ✅", Claro Fox+ Guatemala 
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅", Claro Fox+ Guatemala 
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/371672.ts
 
 #EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Navidad Chanel 
