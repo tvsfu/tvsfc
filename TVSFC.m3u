@@ -183,7 +183,7 @@ https://tv91.hostingnuclear.com:19360/intercable/intercable.m3u8
 https://stream.digitalgt.com:3136/live/multivisionlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/mBNOSzl.png" group-title="✅ TV GUATEMALA ✅", Nim TV HD Solola 
 https://cdn.streamhispanatv.net:3210/live/nimtvgtlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YBgjytr2/Canal-Verapaz-TV-en-vivo.png" group-title="✅ TV GUATEMALA ✅", Verapaz TV HD 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YBgjytr2/Canal-Verapaz-T1³¹3s14Verapaz TV HD s4s1 es q3zqrq qq3aV-en-vivo.png" group-title="✅ TV GUATEMALA ✅", Canal Verapaz TV HD Alta Verapaz 
 https://tvstream.alojawebgt.net:3960/live/verapaztvlive.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jdnHci0.png" group-title="✅ TV GUATEMALA ✅",TVS Retro TV Solola
 https://cdn.streamhispanatv.net:3531/live/tvsretrogtlive.m3u8
@@ -198,15 +198,15 @@ https://cdn.streamhispanatv.net:3622/live/canalixillive.m3u8
 https://stream.meteorito.cloud:1947/canal6/smil:canal6.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.technettv.com/channel/27063/logo_256_1720730035.png" group-title="✅ TV GUATEMALA ✅",TV5 HD Solola
 http://45.5.118.152:8000/play/a09y/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",Canal 5 HD
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-04JBkrngPxKhwQTQOIP-hfz8b4EFY_EeEA3zpFcsLg&s=10" group-title="✅ TV GUATEMALA ✅",Canal 5 HD Esquipulas 
 http://190.83.9.222:8000/play/ca016/index.m3u8
 #EXTINF:-1 tvg-id="CanalAntigua.gt" tvg-logo="https://i.imgur.com/edZjzbS.png" group-title="✅ TV GUATEMALA ✅",Canal Antigua SD Guate
 http://181.119.177.253:8000/play/a03l/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.tvq.tv/assets/img/logo.png" group-title="✅ TV GUATEMALA ✅",Canal TVQ LIVE HD Guate
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Tv
+#EXTINF:-1 tvg-logo="" group-title="✅ TV GUATEMALA ✅",TVQ Tv Guate 
 https://cdn-us-east-prod-ingest-infra-dacast-com.akamaized.net/f84e45d42c07da1e7f6bf863d9447b7d/index.m3u8
-#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Teleflix HD
+#EXTINF:-1 tvg-logo="https://tse1.mm.bing.net/th/id/OIP.mHBTOx8YSGwDYUNAbTBKUAHaCv?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Teleflix GT HD Guate 
 http://167.250.223.26:9998/play/a04r/index.m3u8
 #EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.TwgOEKeqbEeHsqxxxxrBYAHaHa?r=0&pid=Api" group-title="✅ TV GUATEMALA ✅",Telecable Salcaja Xela 
 http://186.33.61.182:8000/play/a05p/index.m3u8
@@ -4351,3 +4351,276 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=12863
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=12864
 #EXTINF:-1 tvg-logo="https://img.static-ottera.com/prod/run/linear_channel/logo/aguilaroja_c_1920x1080_0.jpg" group-title="RUN:TIME TV",Águila Roja
 https://djpkijcsi04ot.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-534sg92d7s442/aguro.m3u8
+
+#EXTINF:-1 tvg-name="Navidad2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX_RdAsYHsCvJHEdhdcuaWHE9o5Cmj6SZzkc2IT_3Z9vOWCX6Vq7lU4o8&s=10" group-title="VOD-ESPECIAL-NAVIDAD",Navidad2
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/225210.mkv
+#EXTINF:-1 tvg-name="Mi Pobre Angelito 5 (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nxxcHTbqNrEkrJvtCzxzm3TDtU.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi Pobre Angelito 5 (2012)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/7363.mkv
+#EXTINF:-1 tvg-name="Mi Pobre Angelito 4 (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/q9BAc2Q37oQWcRlMKUkuRilJ90E.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi Pobre Angelito 4 (2002)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/7362.mkv
+#EXTINF:-1 tvg-name="Mi Pobre Angelito 3 (1997)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/720eeviFT6G8SStX2lEgFsYzqAp.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi Pobre Angelito 3 (1997)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/7361.mkv
+#EXTINF:-1 tvg-name="Mi pobre angelito 2: Perdido en Nueva York (1992)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/48Wa6L2QzY47nWqtRCgiqYlecc9.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi pobre angelito 2: Perdido en Nueva York (1992)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/7360.mkv
+#EXTINF:-1 tvg-name="Mi Pobre Angelito (1990)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rjc2a9N5pro1xGsSvvnJ1JDXRGm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi Pobre Angelito (1990)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/7359.mkv
+#EXTINF:-1 tvg-name="Navidad 3" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/s2g8wLNs6G5XYa5ivfUNuWbQTKQ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Navidad 3
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/225247.mkv
+#EXTINF:-1 tvg-name="Mi pobre y dulce angelito (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7VE1ATTuCGZGoPrBuJKXJLz07q4.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mi pobre y dulce angelito (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/46257.mkv
+#EXTINF:-1 tvg-name="Una nueva historia de Navidad (2022)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yFuMiYckriSGykmshy3o6n0thOq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una nueva historia de Navidad (2022)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237520.mkv
+#EXTINF:-1 tvg-name="El Grinch (2000)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El Grinch (2000)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237521.mkv
+#EXTINF:-1 tvg-name="La Navidad de Harold y Kumar (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dj6U3KbuwcjMuDir1bUHp0yDcuB.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad de Harold y Kumar (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237522.mkv
+#EXTINF:-1 tvg-name="Crónicas de Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qz2dTKSQ9VSAswb1O9jWS15jqL1.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Crónicas de Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237523.mkv
+#EXTINF:-1 tvg-name="A Rienda Suelta12 (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qz2dTKSQ9VSAswb1O9jWS15jqL1.jpg" group-title="VOD-ESPECIAL-NAVIDAD",A Rienda Suelta12 (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237524.mkv
+#EXTINF:-1 tvg-name="Christmas with a Prince (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/f36niI1QKbUUN7hh6lbeIEUIv4P.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Christmas with a Prince (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237525.mkv
+#EXTINF:-1 tvg-name="Una acción para Navidad (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kQ1eqZddqCi7eXPqZse3XB60Cxz.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una acción para Navidad (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237526.mkv
+#EXTINF:-1 tvg-name="¡Vaya Santa Claus! (1994)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9MeuzcdtXtZtrggxq53ew5p1Ekb.jpg" group-title="VOD-ESPECIAL-NAVIDAD",¡Vaya Santa Claus! (1994)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237527.mkv
+#EXTINF:-1 tvg-name="La estación de la felicidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/iWkm5KikTC3kRjc5rGlktSSMHlM.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La estación de la felicidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237528.mkv
+#EXTINF:-1 tvg-name="Tut Tut Cory Bólidos: Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fTsULguy08O7nRmkhifnGtAcDq9.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Tut Tut Cory Bólidos: Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237529.mkv
+#EXTINF:-1 tvg-name="Los Pinguinos De Madagascar En Travesura Navideña (2005)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/fTsULguy08O7nRmkhifnGtAcDq9.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Los Pinguinos De Madagascar En Travesura Navideña (2005)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237530.mkv
+#EXTINF:-1 tvg-name="Un padre en apuros (1996)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ajuYAcn5LDxXE7yoDISTsL0BCuy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un padre en apuros (1996)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237531.mkv
+#EXTINF:-1 tvg-name="Navidades en California: Luces de la ciudad (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l5Xhmn0qTesZhhY8ieXMdq1xdSC.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Navidades en California: Luces de la ciudad (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237532.mkv
+#EXTINF:-1 tvg-name="Puppy Star Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/l5Xhmn0qTesZhhY8ieXMdq1xdSC.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Puppy Star Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237533.mkv
+#EXTINF:-1 tvg-name="A Little Christmas Charm (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jt1wNBJ4RffAH46RmduatD3OUML.jpg" group-title="VOD-ESPECIAL-NAVIDAD",A Little Christmas Charm (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237534.mkv
+#EXTINF:-1 tvg-name="Una Navidad A La Medida (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/jt1wNBJ4RffAH46RmduatD3OUML.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad A La Medida (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237535.mkv
+#EXTINF:-1 tvg-name="Atrapada en la Navidad (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nIWGp0jQzHvX6H3vEdPwOKwr931.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Atrapada en la Navidad (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237536.mkv
+#EXTINF:-1 tvg-name="A Royal Christmas Engagement (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQhIhzrw3vzqqZJiOJ0UASjX78p.jpg" group-title="VOD-ESPECIAL-NAVIDAD",A Royal Christmas Engagement (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237537.mkv
+#EXTINF:-1 tvg-name="Clásicos Navideños de DreamWorks (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xQhIhzrw3vzqqZJiOJ0UASjX78p.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Clásicos Navideños de DreamWorks (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237538.mkv
+#EXTINF:-1 tvg-name="Dreamworks: dulce hogar, dulce Navidad (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yj6jGwxf3t71k8QEAEuzP88ReuR.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Dreamworks: dulce hogar, dulce Navidad (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237539.mkv
+#EXTINF:-1 tvg-name="Una Navidad de locos (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xwcvnwlVWuGefRCH7EMmciMfAjW.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad de locos (2004)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237540.mkv
+#EXTINF:-1 tvg-name="Historias de Navidad (1983)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6zQwRUJcDvLiLIrUjdTtt1WZUkJ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Historias de Navidad (1983)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237541.mkv
+#EXTINF:-1 tvg-name="Chichipatos: ¡qué chimba de Navidad! (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cJMlBQCQpj3dhwhEPDNdI8BP2Z9.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Chichipatos: ¡qué chimba de Navidad! (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237542.mkv
+#EXTINF:-1 tvg-name="Elliot the Littlest Reindeer (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3CwWjknwfjE1FndfvLFmx1Q4IMd.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Elliot the Littlest Reindeer (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237543.mkv
+#EXTINF:-1 tvg-name="Un Principe para Navidad La boda real (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3CwWjknwfjE1FndfvLFmx1Q4IMd.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un Principe para Navidad La boda real (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237544.mkv
+#EXTINF:-1 tvg-name="La cita navideña de papá (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mAfeEGYIwEG4YmVk77pv8fk0Dpr.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La cita navideña de papá (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237545.mkv
+#EXTINF:-1 tvg-name="Una Navidad Con Los Muppets (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mAfeEGYIwEG4YmVk77pv8fk0Dpr.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad Con Los Muppets (1993)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237546.mkv
+#EXTINF:-1 tvg-name="¡Scooby-Doo!: Navidades siniestras (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rVd898dHDsKMqKYtXhCZXjnrwCA.jpg" group-title="VOD-ESPECIAL-NAVIDAD",¡Scooby-Doo!: Navidades siniestras (2012)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237547.mkv
+#EXTINF:-1 tvg-name="Las Navidades de Pete (2013)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUThHZFYM6mEH3REIQ76BGMdkAi.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Las Navidades de Pete (2013)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237548.mkv
+#EXTINF:-1 tvg-name="La lista Perfecta de Navidad (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUThHZFYM6mEH3REIQ76BGMdkAi.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La lista Perfecta de Navidad (2014)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237549.mkv
+#EXTINF:-1 tvg-name="Una Cenicienta moderna: Un deseo de Navidad (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1fwwF00YNq3vFfejf10diVp28f4.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Cenicienta moderna: Un deseo de Navidad (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237550.mkv
+#EXTINF:-1 tvg-name="Feliz Navidad, Drake y Josh (2008)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/59GoXODSKpd3yMXgM4xXlNmf7jq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Feliz Navidad, Drake y Josh (2008)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237551.mkv
+#EXTINF:-1 tvg-name="Klaus (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aLniylyJlbXEdxvaGSuQkRACWUx.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Klaus (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237552.mkv
+#EXTINF:-1 tvg-name="El calendario de Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/vtEzT3LluKKW0T9fcfzG7sdfkEh.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El calendario de Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237553.mkv
+#EXTINF:-1 tvg-name="Una auténtica muñeca de Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rMeur8DpW2vPZ1Y0uWBgB2PbXx.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una auténtica muñeca de Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237554.mkv
+#EXTINF:-1 tvg-name="Buena Suerte Charlie Es Navidad (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7rMeur8DpW2vPZ1Y0uWBgB2PbXx.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Buena Suerte Charlie Es Navidad (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237555.mkv
+#EXTINF:-1 tvg-name="Arthur Christmas: Operación regalo (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xP70Ue7gqD9xrjj5ly55Mhx3HQ1.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Arthur Christmas: Operación regalo (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237556.mkv
+#EXTINF:-1 tvg-name="Mighty Express: Una aventura navideña (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qhBKAkLCGfQxaLC1BgV5N4nVQa0.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mighty Express: Una aventura navideña (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237557.mkv
+#EXTINF:-1 tvg-name="La Navidad de Garfield (1987)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qhBKAkLCGfQxaLC1BgV5N4nVQa0.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad de Garfield (1987)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237558.mkv
+#EXTINF:-1 tvg-name="Pups Alone (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/oz0Ip07z1UQMkPeU2XjvQKwJfKM.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Pups Alone (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237559.mkv
+#EXTINF:-1 tvg-name="Christmas Together (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/MKgopT6vlEc6aUR71MUOs7SCaR.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Christmas Together (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237560.mkv
+#EXTINF:-1 tvg-name="Gremlins (1984)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/73Lf0JYHyWyZQGu04wvzzM3hh0l.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Gremlins (1984)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237561.mkv
+#EXTINF:-1 tvg-name="Shoelaces for Christmas (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qzuQSSHlVA7QXpeXx9zW0pTSXNr.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Shoelaces for Christmas (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237562.mkv
+#EXTINF:-1 tvg-name="Las Shrektaculares Navidades de Asno (2010)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/OGmm6RQnAbWEErAfdA36ehYmPW.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Las Shrektaculares Navidades de Asno (2010)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237563.mkv
+#EXTINF:-1 tvg-name="Polar Express (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ja6QGEUkP8t3wjjoHYvpRStomlT.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Polar Express (2004)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237564.mkv
+#EXTINF:-1 tvg-name="Celebremos: Eterna Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1skJYYBkH7aBHlTxrkcreS3QeEA.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Celebremos: Eterna Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237565.mkv
+#EXTINF:-1 tvg-name="The Christmas Edition (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fjUjajYLlGsou9X2PuWd6CZl6J.jpg" group-title="VOD-ESPECIAL-NAVIDAD",The Christmas Edition (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237566.mkv
+#EXTINF:-1 tvg-name="Lanny y Wayne Operacion Santa (2010)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2fjUjajYLlGsou9X2PuWd6CZl6J.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Lanny y Wayne Operacion Santa (2010)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237567.mkv
+#EXTINF:-1 tvg-name="La Navidad mágica de Timmy (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/a3ipMyRyXv5WKUXxYWNNqkeHTEO.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad mágica de Timmy (2012)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237568.mkv
+#EXTINF:-1 tvg-name="Christmas Matchmakers (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mwys26NuCQf35gdLijuGeDFzNSq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Christmas Matchmakers (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237569.mkv
+#EXTINF:-1 tvg-name="Fuego cruzado por Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNNHfy8GI0qDvxuTdq0vxT95eUg.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Fuego cruzado por Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237570.mkv
+#EXTINF:-1 tvg-name="Fiesta de Navidad en la Oficina (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hNNHfy8GI0qDvxuTdq0vxT95eUg.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Fiesta de Navidad en la Oficina (2016)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237571.mkv
+#EXTINF:-1 tvg-name="Un príncipe de Navidad: Bebé real (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/aBI8CcMVaiTSS28n34uAx7ZVit2.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un príncipe de Navidad: Bebé real (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237572.mkv
+#EXTINF:-1 tvg-name="LEGO Star Wars: Especial Felices Fiestas (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ApYuiyKtkyA1SMC6UgvKZczPwUj.jpg" group-title="VOD-ESPECIAL-NAVIDAD",LEGO Star Wars: Especial Felices Fiestas (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237573.mkv
+#EXTINF:-1 tvg-name="Juguetes de terror (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/nlu8YdfUNRrxonk1fvgr2jyXkBm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Juguetes de terror (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237574.mkv
+#EXTINF:-1 tvg-name="¡Socorro! Ya es Navidad (1989)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",¡Socorro! Ya es Navidad (1989)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237575.mkv
+#EXTINF:-1 tvg-name="El Regalo Prometido2 (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El Regalo Prometido2 (2014)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237576.mkv
+#EXTINF:-1 tvg-name="La Navidad de las madres rebeldes (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad de las madres rebeldes (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237577.mkv
+#EXTINF:-1 tvg-name="Navidad con Vista de Ensueño (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Navidad con Vista de Ensueño (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237578.mkv
+#EXTINF:-1 tvg-name="Lanny y Wayne Traviesos vs Buenos (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/qmyeMduOLqrNqBpAaMwC7Qivwoy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Lanny y Wayne Traviesos vs Buenos (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237579.mkv
+#EXTINF:-1 tvg-name="La mega Naviguay del Capitán Calzoncillos (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9hcTQjVELQ2YADehYEjBNt6Byib.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La mega Naviguay del Capitán Calzoncillos (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237580.mkv
+#EXTINF:-1 tvg-name="Sabrina Un Cuento Invernal - Especial Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9hcTQjVELQ2YADehYEjBNt6Byib.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Sabrina Un Cuento Invernal - Especial Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237581.mkv
+#EXTINF:-1 tvg-name="High School Musical Especial de las Fiestas (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9hcTQjVELQ2YADehYEjBNt6Byib.jpg" group-title="VOD-ESPECIAL-NAVIDAD",High School Musical Especial de las Fiestas (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237582.mkv
+#EXTINF:-1 tvg-name="Operación Feliz Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mEqi2AMFZk550l4Rnsh9FsZ0MLy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Operación Feliz Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237583.mkv
+#EXTINF:-1 tvg-name="Matar a Santa (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/7Z6huzUPEZjhpx2Ud5pO4XpTJQ2.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Matar a Santa (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237584.mkv
+#EXTINF:-1 tvg-name="Mickey descubre la Navidad (1999)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/54KDm2yE3YcHtNoLTPL2ceZcTsP.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Mickey descubre la Navidad (1999)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237585.mkv
+#EXTINF:-1 tvg-name="10 Horas para o Natal (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQF84E6xXSPur1gEbyKJ2P1BECp.jpg" group-title="VOD-ESPECIAL-NAVIDAD",10 Horas para o Natal (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237586.mkv
+#EXTINF:-1 tvg-name="Chico Bon Bon ¡Baya fiesta! (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/zQF84E6xXSPur1gEbyKJ2P1BECp.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Chico Bon Bon ¡Baya fiesta! (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237587.mkv
+#EXTINF:-1 tvg-name="Amadrinadas (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/m0XU35sApYXtMH7RXHNsY84M4mV.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Amadrinadas (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237588.mkv
+#EXTINF:-1 tvg-name="Pesadilla antes de Navidad (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Pesadilla antes de Navidad (1993)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237589.mkv
+#EXTINF:-1 tvg-name="The Santa Clause3 (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/pqFPpQ77VZ0moRgRRsxx7p39CS3.jpg" group-title="VOD-ESPECIAL-NAVIDAD",The Santa Clause3 (2006)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237590.mkv
+#EXTINF:-1 tvg-name="Un cuento de navidad (1984)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uRTI1i5X7UfTjOu6hW4SWcwVas3.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un cuento de navidad (1984)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237591.mkv
+#EXTINF:-1 tvg-name="Un Castillo por Navidad (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bDHd2sMz0kVcGcmHMe2ClHuUnp6.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un Castillo por Navidad (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237592.mkv
+#EXTINF:-1 tvg-name="El Looney Cuento de Navidad (2006)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dPEFKp0yoWjnpfJ8vzSG7rLjNZn.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El Looney Cuento de Navidad (2006)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237593.mkv
+#EXTINF:-1 tvg-name="Supermonstruos Los Ayudantes de Santa (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dPEFKp0yoWjnpfJ8vzSG7rLjNZn.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Supermonstruos Los Ayudantes de Santa (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237594.mkv
+#EXTINF:-1 tvg-name="48 deseos de Navidad (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yz3BdtQuWxBvjyXqhwLCdzbTxj.jpg" group-title="VOD-ESPECIAL-NAVIDAD",48 deseos de Navidad (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237595.mkv
+#EXTINF:-1 tvg-name="Un deseo para navidad (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNw7TfjhCtA5K39zGALINcJhWdm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un deseo para navidad (2016)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237596.mkv
+#EXTINF:-1 tvg-name="Los Supermonstruos salvan la Navidad (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNw7TfjhCtA5K39zGALINcJhWdm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Los Supermonstruos salvan la Navidad (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237597.mkv
+#EXTINF:-1 tvg-name="No Duermas Hasta Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wNw7TfjhCtA5K39zGALINcJhWdm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",No Duermas Hasta Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237598.mkv
+#EXTINF:-1 tvg-name="Oddbods: Navidad en peligro (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/uEq1gii3EDAyYbJuabCQpb2dAAE.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Oddbods: Navidad en peligro (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237599.mkv
+#EXTINF:-1 tvg-name="Una Navidad en Alaska (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad en Alaska (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237600.mkv
+#EXTINF:-1 tvg-name="Merry Christmas Mr Lawrence (1983)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dSsJ68MHxtmnMOIaqafPm9SvfDa.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Merry Christmas Mr Lawrence (1983)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237601.mkv
+#EXTINF:-1 tvg-name="A Christmas Love Story (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/lQ0d6j1ihKu1HVsVu4nFongenj9.jpg" group-title="VOD-ESPECIAL-NAVIDAD",A Christmas Love Story (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237602.mkv
+#EXTINF:-1 tvg-name="Compartiendo la navidad (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/tZO8XClA6mvn5R1aLnzmkD6oweQ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Compartiendo la navidad (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237603.mkv
+#EXTINF:-1 tvg-name="Una Navidad Con Corgi (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1SRzWkTWJSTvJppdzob7oJHfAQS.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad Con Corgi (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237604.mkv
+#EXTINF:-1 tvg-name="La Navidad de Charlie Brown (1965)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/9MIBIU9T12Gwc9mfo71tlvB5V7w.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad de Charlie Brown (1965)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237605.mkv
+#EXTINF:-1 tvg-name="Operación Feliz Navidad: La estafa de los duendes (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7H6r0SN0BqMY3ZNuJxaOHDVFut.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Operación Feliz Navidad: La estafa de los duendes (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237606.mkv
+#EXTINF:-1 tvg-name="The Claus Family (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7H6r0SN0BqMY3ZNuJxaOHDVFut.jpg" group-title="VOD-ESPECIAL-NAVIDAD",The Claus Family (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237607.mkv
+#EXTINF:-1 tvg-name="La Bella y la Bestia2 (1997)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/p7H6r0SN0BqMY3ZNuJxaOHDVFut.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Bella y la Bestia2 (1997)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237608.mkv
+#EXTINF:-1 tvg-name="Feliz NaviDAD (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDUW43rl3H6H8I2YXhfXwLeTkYq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Feliz NaviDAD (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237609.mkv
+#EXTINF:-1 tvg-name="Una Navidad en Apuros (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDUW43rl3H6H8I2YXhfXwLeTkYq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad en Apuros (2014)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237610.mkv
+#EXTINF:-1 tvg-name="Elf El Duende (2003)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/dDUW43rl3H6H8I2YXhfXwLeTkYq.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Elf El Duende (2003)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237611.mkv
+#EXTINF:-1 tvg-name="Una Navidad en verano (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/bSLVjQ78fYmHwqB7QtBqkqwhC9y.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad en verano (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237612.mkv
+#EXTINF:-1 tvg-name="Un milagro de Navidad (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/hejOUQTG6l0q1PC8gxPAEc8SH70.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un milagro de Navidad (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237613.mkv
+#EXTINF:-1 tvg-name="Sorpresa en Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v8zNSSglVJ9c8BpOLmUghuPCtP2.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Sorpresa en Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237614.mkv
+#EXTINF:-1 tvg-name="Querida Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ygvTxbjp56Y5Lh3krxYZI84kWGO.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Querida Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237615.mkv
+#EXTINF:-1 tvg-name="Una Navidad en Nigeria (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2xSilzqfs1aY67mGW0aun6PS0cv.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Navidad en Nigeria (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237616.mkv
+#EXTINF:-1 tvg-name="Clásicos Navideños de DreamWorks2 (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2xSilzqfs1aY67mGW0aun6PS0cv.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Clásicos Navideños de DreamWorks2 (2012)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237617.mkv
+#EXTINF:-1 tvg-name="La Navidad de Ángela (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cbydzuHkKxrMIZN2O7XP6yQ4zcu.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad de Ángela (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237618.mkv
+#EXTINF:-1 tvg-name="Shrek Ogrorosa La Navidad (2007)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/cbydzuHkKxrMIZN2O7XP6yQ4zcu.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Shrek Ogrorosa La Navidad (2007)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237619.mkv
+#EXTINF:-1 tvg-name="La fiesta de Navidad (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3QwvhdOZSNJdHbHcL9aIwp3l9mD.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La fiesta de Navidad (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237620.mkv
+#EXTINF:-1 tvg-name="Nos vemos la próxima Navidad (2024)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAHWgOY7NqxwoLZsl6HpbGDYcSc.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Nos vemos la próxima Navidad (2024)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237621.mkv
+#EXTINF:-1 tvg-name="Winnie Pooh Unas fiestas con mucho Pooh (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sAHWgOY7NqxwoLZsl6HpbGDYcSc.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Winnie Pooh Unas fiestas con mucho Pooh (2002)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237622.mkv
+#EXTINF:-1 tvg-name="Santa Claus 2 (2002)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/guvfz4sLlMU3JS9gS5zhwjxrIpM.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Santa Claus 2 (2002)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237623.mkv
+#EXTINF:-1 tvg-name="The Christmas Dragon (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/kUjPBs8T1g68Ho2gtd60fpSOmZM.jpg" group-title="VOD-ESPECIAL-NAVIDAD",The Christmas Dragon (2014)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237624.mkv
+#EXTINF:-1 tvg-name="ALF Special Christmas (1987)" tvg-logo="https://a.ltrbxd.com/resized/film-poster/9/5/8/9/0/9/958909-alf-s-special-christmas-0-600-0-900-crop.jpg?v=23d8a829a1" group-title="VOD-ESPECIAL-NAVIDAD",ALF Special Christmas (1987)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237625.mkv
+#EXTINF:-1 tvg-name="The Legend of the Christmas Witch (2018)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mnkbzObFOMTeUCVyJuCtMFEEIgG.jpg" group-title="VOD-ESPECIAL-NAVIDAD",The Legend of the Christmas Witch (2018)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237626.mkv
+#EXTINF:-1 tvg-name="Christmas CEO (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/sEr64YRNev9EW7YIyUqpcxK8Z9T.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Christmas CEO (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237627.mkv
+#EXTINF:-1 tvg-name="Patrulla de aterrizaje (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mz6GNwvv4NUvY6q1fXwAvT6RgZa.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Patrulla de aterrizaje (2009)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237628.mkv
+#EXTINF:-1 tvg-name="Una Historia de Terror para Navidad (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/v7GkDorZgmD090U4Uhf0g6gng05.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Una Historia de Terror para Navidad (2015)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237629.mkv
+#EXTINF:-1 tvg-name="El hombre que inventó la Navidad (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yJqp9bp6Ig6RxJIRkxeFNRLJDb4.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El hombre que inventó la Navidad (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237630.mkv
+#EXTINF:-1 tvg-name="Sobreviviendo a la Navidad (2004)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/eCfZl8fByChUZkIdpXWjgtXnvMR.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Sobreviviendo a la Navidad (2004)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237631.mkv
+#EXTINF:-1 tvg-name="Un príncipe de Navidad (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/6GUawOmTOdSCSNIscteIRtXINSp.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Un príncipe de Navidad (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237632.mkv
+#EXTINF:-1 tvg-name="Navidades con Basurete (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/2kWVSZfK9gbbNQD93Qwi8VvYjlB.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Navidades con Basurete (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237633.mkv
+#EXTINF:-1 tvg-name="El origen de los guardianes (2012)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/deTVL9lgx1yegoN4JXSdRcrVr6m.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El origen de los guardianes (2012)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237634.mkv
+#EXTINF:-1 tvg-name="Navidades con los StoryBots (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/rF16zfqAuvvaDrZpZkpiVHjdXYn.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Navidades con los StoryBots (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237635.mkv
+#EXTINF:-1 tvg-name="Krampus: Maldita Navidad (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/ylhJfwokavPDC0BPVe5IcM9WdSZ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Krampus: Maldita Navidad (2015)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237636.mkv
+#EXTINF:-1 tvg-name="El Secreto de Navidad (2019)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/upyKcV61QJGIZFLXvACcCQVixAm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",El Secreto de Navidad (2019)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237637.mkv
+#EXTINF:-1 tvg-name="Miraculous Especial de Navidad (2016)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/upyKcV61QJGIZFLXvACcCQVixAm.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Miraculous Especial de Navidad (2016)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237638.mkv
+#EXTINF:-1 tvg-name="La Leyenda de la Bruja de Navidad: El Origen (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xhATbaqDy2O63NBg2xPk9TPgqEy.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Leyenda de la Bruja de Navidad: El Origen (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237639.mkv
+#EXTINF:-1 tvg-name="Regalo De Navidad (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/1PlcdUR8dXdPpxWQnXiNa63rp0q.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Regalo De Navidad (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237640.mkv
+#EXTINF:-1 tvg-name="Por fin solo en casa (2021)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/5K7qxX77PJXWuzkZD8rOBduCEKo.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Por fin solo en casa (2021)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237641.mkv
+#EXTINF:-1 tvg-name="Todos los perros van al cielo: Un cuento de Navidad (1998)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yuCHdVrldhKU7OL7JKiyrFBhOBW.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Todos los perros van al cielo: Un cuento de Navidad (1998)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237642.mkv
+#EXTINF:-1 tvg-name="Cuento de Navidad (2009)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/meN97hs1BtmChq16NFhWxOI8och.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Cuento de Navidad (2009)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237643.mkv
+#EXTINF:-1 tvg-name="La Nochebuena es mi condena (2020)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3h2T1CbixZ8JMAlbAaXWex8q5WJ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Nochebuena es mi condena (2020)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237644.mkv
+#EXTINF:-1 tvg-name="La Navidad vuelve a Canaan (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/wYfAPLe1hB5vHZgPMmAi2MW1NEU.jpg" group-title="VOD-ESPECIAL-NAVIDAD",La Navidad vuelve a Canaan (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237645.mkv
+#EXTINF:-1 tvg-name="Herencia navideña (2017)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/xvJMNDSizLT7cEyeJmnzKvMCRvJ.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Herencia navideña (2017)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237646.mkv
+#EXTINF:-1 tvg-name="Los Pitufos: Cuento de Navidad (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mXGT32oOHNJobzXhTrXExcqdsep.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Los Pitufos: Cuento de Navidad (2011)
+http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237647.mkv
