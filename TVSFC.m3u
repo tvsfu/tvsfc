@@ -24,7 +24,7 @@ http://45.5.118.152:8000/play/a02s/index.m3u8
 #EXTINF:-1 tvg-id="Canal13-Trecevision.gt" tvg-logo="https://i.imgur.com/C1yVU3J.png" group-title="✅ TV GUATEMALA ✅",Canal 13 SD  Guate Opc.3
 http://190.61.101.11:7050/play/a07f/index.m3u8?hls
 #EXTINF:-1 xm-ott="{ID}" tvg-id="" tvg-name="TN23" tvg-logo="https://alba-gt-chapintv.cdn.mediatiquepress.com/wp-content/uploads/2022/03/TN23-2-700x432.jpg" group-title="✅ TV GUATEMALA ✅",TN23 HD Guate
-https://dlaznbhr6a7r9.cloudfront.net/0_3/index.m3u8
+https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Guate
 https://ddycmnicl95kp.cloudfront.net/live/by1ualyjwslr/master.m3u8
 #EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="✅ TV GUATEMALA ✅",TN23 SD Guate Opc.2
@@ -404,26 +404,26 @@ http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/526283.ts
 #EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Navidad 24/7
 http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/320388.ts
 
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 01❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349402.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 02❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349403.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 03❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349404.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 04❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349405.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 05❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349406.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 06❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/349407.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 07❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/869161.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 08❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/869162.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 09❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/869163.ts
-#EXTINF:-1 tvg-logo="" group-title="❄️Especial Navidad 24/7🎄",⛄Navidad 10❄️
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/869164.ts
+#EXTINF:-1 tvg-id="349402" tvg-name="❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349402.m3u8
+#EXTINF:-1 tvg-id="349403" tvg-name="❄️NAVIDAD 02 - NAVIDAD 2026❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 02 - NAVIDAD 2026❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349403.m3u8
+#EXTINF:-1 tvg-id="349404" tvg-name="❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349404.m3u8
+#EXTINF:-1 tvg-id="349405" tvg-name="❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349405.m3u8
+#EXTINF:-1 tvg-id="349406" tvg-name="❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349406.m3u8
+#EXTINF:-1 tvg-id="349407" tvg-name="❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349407.m3u8
+#EXTINF:-1 tvg-id="869161" tvg-name="❄️NAVIDAD 07 - ESPECIALES INFANTILES❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 07 - ESPECIALES INFANTILES❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869161.m3u8
+#EXTINF:-1 tvg-id="869162" tvg-name="❄️NAVIDAD 08 - MUSICALES Y SHOWS DE NAVIDAD❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 08 - MUSICALES Y SHOWS DE NAVIDAD❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869162.m3u8
+#EXTINF:-1 tvg-id="869163" tvg-name="❄️NAVIDAD 09 - SERIES Y MINISERIES DE NAVIDAD❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 09 - SERIES Y MINISERIES DE NAVIDAD❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869163.m3u8
+#EXTINF:-1 tvg-id="869164" tvg-name="❄️NAVIDAD 01 - NAVIDAD: SAGAS CLÁSICAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 01 - NAVIDAD: SAGAS CLÁSICAS❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869164.m3u8
 
 #EXTINF:-1 tvg-logo="" group-title="▶️ 24/7 EXCLUSIVO PELICULAS",24/7 Terminator 
 http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/315399.ts
