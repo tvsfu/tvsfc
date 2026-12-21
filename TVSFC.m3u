@@ -578,26 +578,26 @@ http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/216064.ts
 #EXTINF:-1 tvg-logo="" group-title="▶️ 24/7 CINEMA VIP◀️",Cine Accion Plus
 http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/216066.ts
 
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376806.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 2
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376807.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 3
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376808.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 4
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376809.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 5
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376810.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 6
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376811.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 7
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376812.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 8
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376813.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 9
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376814.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐24/7 Religion✡️", CINEMA 10
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/376815.ts
+#EXTINF:-1 tvg-id="1176822" tvg-name="24/7 SEMANA SANTA" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176822.m3u8
+#EXTINF:-1 tvg-id="1176823" tvg-name="24/7 SEMANA SANTA 2" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 2
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176823.m3u8
+#EXTINF:-1 tvg-id="1176824" tvg-name="24/7 SEMANA SANTA 3" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 3
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176824.m3u8
+#EXTINF:-1 tvg-id="1176825" tvg-name="24/7 SEMANA SANTA 4" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 4
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176825.m3u8
+#EXTINF:-1 tvg-id="1176826" tvg-name="24/7 SEMANA SANTA 5" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 5
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176826.m3u8
+#EXTINF:-1 tvg-id="1176827" tvg-name="24/7 SEMANA SANTA 6" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 6
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176827.m3u8
+#EXTINF:-1 tvg-id="1176828" tvg-name="24/7 SEMANA SANTA 7" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 7
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176828.m3u8
+#EXTINF:-1 tvg-id="1176829" tvg-name="24/7 SEMANA SANTA 8" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 8
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176829.m3u8
+#EXTINF:-1 tvg-id="1176830" tvg-name="24/7 SEMANA SANTA 9" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 9
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176830.m3u8
+#EXTINF:-1 tvg-id="1176831" tvg-name="24/7 SEMANA SANTA 10" tvg-logo="" group-title="⭐RELIGION⭐",24/7 CINEMA 10
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176831.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xDrc5MD/CORALTv.png" group-title="Bolivia",Coral TV
 https://tv.mediacp.eu:8081/coraltv/index.m3u8
