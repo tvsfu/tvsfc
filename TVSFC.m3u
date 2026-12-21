@@ -378,54 +378,70 @@ https://panel.innovatestream.pe:10992/stream
 https://panel.innovatestream.pe:10969/stream
 
 
+#EXTINF:-1 tvg-id="christmas-hits" tvg-name="▸ Christmas Hits (Lat-Eng)" tvg-logo="http://puntoz.net/LOGOS/christmashits220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Christmas Hits (Lat-Eng)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/537977.m3u8
+#EXTINF:-1 tvg-id="tnt-christmas" tvg-name="▸ TNT Christmas Maximus (Lat-Eng) Exclusivo" tvg-logo="http://puntoz.net/LOGOS/tntchristmas200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ TNT Christmas Maximus (Lat-Eng) Exclusivo
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/538855.m3u8
+#EXTINF:-1 tvg-id="navidad-channel" tvg-name="▸ Navidad Channel (Lat-Eng)" tvg-logo="http://puntoz.net/LOGOS/navidadchannel200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Navidad Channel (Lat-Eng)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/526280.m3u8
+#EXTINF:-1 tvg-id="cinema-christmas" tvg-name="▸ Cinema Christmas (Lat-Eng)" tvg-logo="http://puntoz.net/LOGOS/cinemanavidad220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Cinema Christmas (Lat-Eng)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/528882.m3u8
+#EXTINF:-1 tvg-id="christmas-channel" tvg-name="▸ Christmas Channel (Dual Audio)" tvg-logo="http://puntoz.net/LOGOS/christmaschannel200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Christmas Channel (Dual Audio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/528885.m3u8
+#EXTINF:-1 tvg-id="hallmark" tvg-name="▸ Hallmark Channel en Español" tvg-logo="http://puntoz.net/LOGOS/hallmark220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Hallmark Channel en Español
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/530829.m3u8
+#EXTINF:-1 tvg-id="hallmark-family" tvg-name="▸ Hallmark Family en Español" tvg-logo="http://puntoz.net/LOGOS/hallmarkfamily220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Hallmark Family en Español
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/530832.m3u8
+#EXTINF:-1 tvg-id="Canal.Studio.Universal.(México).mx" tvg-name="▸ Studio Universal Oeste" tvg-logo="http://puntoz.net/LOGOS/studiouniversalnavidad2128oste.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Studio Universal Oeste
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/268302.m3u8
+#EXTINF:-1 tvg-id="206" tvg-name="▸ Studio Universal" tvg-logo="http://puntoz.net/LOGOS/studiouniversalnavidad.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Studio Universal
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/327470.m3u8
+#EXTINF:-1 tvg-id="Canal.Lifetime.(México).mx" tvg-name="▸ Lifetime Oeste" tvg-logo="http://puntoz.net/LOGOS/lifetimerojo.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Lifetime Oeste
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/144026.m3u8
+#EXTINF:-1 tvg-id="211" tvg-name="▸ Lifetime" tvg-logo="http://puntoz.net/LOGOS/lifetime1.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Lifetime
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/327475.m3u8
+#EXTINF:-1 tvg-id="great-american-christmas" tvg-name="▸ Great American Christmas en Español" tvg-logo="http://puntoz.net/LOGOS/greatamericanchristmas.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Great American Christmas en Español
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/536675.m3u8
+#EXTINF:-1 tvg-id="great-christmas" tvg-name="▸ Great Christmas" tvg-logo="http://puntoz.net/LOGOS/greatvhristmas220.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Great Christmas
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/534397.m3u8
+#EXTINF:-1 tvg-id="pluto-tv-navidad" tvg-name="▸ Pluto Tv Navidad" tvg-logo="http://puntoz.net/LOGOS/plutonavidad220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Pluto Tv Navidad
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/530826.m3u8
+#EXTINF:-1 tvg-id="netflix-navidad" tvg-name="▸ Netflix Navidad (Dual Audio)" tvg-logo="http://puntoz.net/LOGOS/netflixnavidad200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Netflix Navidad (Dual Audio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/525949.m3u8
+#EXTINF:-1 tvg-id="prime-video-christmas" tvg-name="▸ Prime Video Christmas (Dual Audio)" tvg-logo="http://puntoz.net/LOGOS/primenavidad128.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Prime Video Christmas (Dual Audio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/526972.m3u8
+#EXTINF:-1 tvg-id="disney-christmas" tvg-name="▸ Disney Christmas (Dual Audio)" tvg-logo="http://puntoz.net/LOGOS/Disneypluschristmastv.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Disney Christmas (Dual Audio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/525952.m3u8
+#EXTINF:-1 tvg-id="satel-navidad" tvg-name="▸ Satel Navidad (Dual Audio)" tvg-logo="http://puntoz.net/LOGOS/satelnavidad200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Satel Navidad (Dual Audio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/526283.m3u8
+#EXTINF:-1 tvg-id="cartoon-christmas-channel" tvg-name="▸ Cartoon Christmas Channel" tvg-logo="http://puntoz.net/LOGOS/cartoonchristmaschannel.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Cartoon Christmas Channel
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/530835.m3u8
+#EXTINF:-1 tvg-id="los-simpsons-navidad" tvg-name="▸ Los Simpsons Navidad (Multiaudio)" tvg-logo="http://puntoz.net/LOGOS/lossimpsonsnavidad200.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Los Simpsons Navidad (Multiaudio)
+https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/525946.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Navidad Chanel 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/526280.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Cinema Christmas
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/528882.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄"Christmas Chanel
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/526280.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Studio Universal Oeste 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/268302.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Studio Universal
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/327470.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Lifetime Oeste 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/144026.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Lifetime
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/327475.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Los Simpson Navidad 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/525946.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Netflix Navidad 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/525949.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Primer Video Christmas 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/526972.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄", Disney Christmas 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/525952.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Satel Navidad 
-http://mnw.elchamp23clor.site:2095/live/israelg/YZSy8mmgqjMu/526283.ts
-#EXTINF:-1 tvg-logo="" group-title="⭐Especial Navidad 24/7🎄",Navidad 24/7
-http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/320388.ts
 
-#EXTINF:-1 tvg-id="349402" tvg-name="❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349402.m3u8
-#EXTINF:-1 tvg-id="349403" tvg-name="❄️NAVIDAD 02 - NAVIDAD 2026❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 02 - NAVIDAD 2026❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349403.m3u8
-#EXTINF:-1 tvg-id="349404" tvg-name="❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349404.m3u8
-#EXTINF:-1 tvg-id="349405" tvg-name="❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349405.m3u8
-#EXTINF:-1 tvg-id="349406" tvg-name="❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349406.m3u8
-#EXTINF:-1 tvg-id="349407" tvg-name="❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/349407.m3u8
-#EXTINF:-1 tvg-id="869161" tvg-name="❄️NAVIDAD 07 - ESPECIALES INFANTILES❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 07 - ESPECIALES INFANTILES❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869161.m3u8
-#EXTINF:-1 tvg-id="869162" tvg-name="❄️NAVIDAD 08 - MUSICALES Y SHOWS DE NAVIDAD❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 08 - MUSICALES Y SHOWS DE NAVIDAD❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869162.m3u8
-#EXTINF:-1 tvg-id="869163" tvg-name="❄️NAVIDAD 09 - SERIES Y MINISERIES DE NAVIDAD❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 09 - SERIES Y MINISERIES DE NAVIDAD❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869163.m3u8
-#EXTINF:-1 tvg-id="869164" tvg-name="❄️NAVIDAD 01 - NAVIDAD: SAGAS CLÁSICAS❄️" tvg-logo="https://png.pngtree.com/png-clipart/20231007/original/pngtree-red-glossy-christmas-icon-representing-247-service-on-photo-png-image_13281121.png" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 01 - NAVIDAD: SAGAS CLÁSICAS❄️
-http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/869164.m3u8
+#EXTM3U url-tvg="http://reborned.cc:8080/xmltv.php?username=Profecancha&password=ZkXYquW9Mz"
+#EXTINF:-1 tvg-id="1176422" tvg-name="❄️NAVIDAD 02 - NAVIDAD 2026❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 02 - NAVIDAD 2026❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176422.m3u8
+#EXTINF:-1 tvg-id="1176423" tvg-name="❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 03 - COMEDIAS FAMILIARES MODERNAS❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176423.m3u8
+#EXTINF:-1 tvg-id="1176424" tvg-name="❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 04 - COMEDIAS ROMANTICAS MODERNAS❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176424.m3u8
+#EXTINF:-1 tvg-id="1176425" tvg-name="❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 05 - CINE LATINO Y ESPAÑOL MODERNO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176425.m3u8
+#EXTINF:-1 tvg-id="1176426" tvg-name="❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 06 - CINE ANIMADO MODERNO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176426.m3u8
+#EXTINF:-1 tvg-id="1176421" tvg-name="❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",❄️NAVIDAD 10 - DRAMA Y CORAZON NAVIDEÑO❄️
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176421.m3u8
+#EXTINF:-1 tvg-id="1176660" tvg-name="24/7 Christmas on Mistletoe Farm" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",24/7 Christmas on Mistletoe Farm
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176660.m3u8
+#EXTINF:-1 tvg-id="1176662" tvg-name="24/7 CINE NAVIDEÑO CLASICOS" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",24/7 CINE NAVIDEÑO CLASICOS
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176662.m3u8
+#EXTINF:-1 tvg-id="1176659" tvg-name="24/7 Cuento de navidad de Mickey" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",24/7 Cuento de navidad de Mickey
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176659.m3u8
+#EXTINF:-1 tvg-id="1176661" tvg-name="24/7 The Santa Clauses" tvg-logo="" group-title="⚡ ESPECIAL NAVIDAD ⚡",24/7 The Santa Clauses
+http://reborned.cc:8080/live/Profecancha/ZkXYquW9Mz/1176661.m3u8
+
 
 #EXTINF:-1 tvg-logo="" group-title="▶️ 24/7 EXCLUSIVO PELICULAS",24/7 Terminator 
 http://skynetmax.live:8080/live/Profecancha/ZkXYquW9Mz/315399.ts
@@ -670,90 +686,9 @@ https://www.dailymotion.com/video/x9ny70y
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://abyayala.tv.bo/en-vivo-2/
 https://seo.tv.bo/hls/AbyaYala.m3u8
+#EXTINF:-1 tvg-logo="https://micanal.ovh/profilePics/79-69e671c2d68f5.png" group-title="Bolivia",TVSXTV HD
+https://micanal.ovh/livestreams/79.H2F2M0K99BWW.m3u8
 
-#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://teleon.tv/
-https://signal.teleon.live/play/0ovixKuZzOTGRRxCwa_ABQhsugeFdXFpCvtA19dpt-tZ8gPAxrJ15aqAsAon_EoLkncMzLuBVGLc1uKPcd2BzLq5ophNY_jwgwJvAWal.m3u8?token=test
-#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS SD Opc.2
-http://181.119.177.253:8000/play/a06f/index.m3u8
-#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS HD Opc.3
-http://45.5.116.228:8000/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://teleon.tv/
-https://signal.teleon.live/play/rP9_TAOqGedqe0XHS4ZRgYZBI9V78fDojJfie5Ph5WuMlJ_XA_TDw0mimsmUS9v6VgHDGGg6UyM5QuQOztz59w6e_WwQI3YXBVVIPh7zAQ.m3u8?token=test
-#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS SD Opc.2
-http://190.61.101.11:7050/play/a06y/index.m3u8?hls
-#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS HD Opc.3
-http://186.33.0.57:8000/play/a03h/index.m3u8
-#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://teleon.tv/
-http://38.95.86.104:61400/play/a02c/index.m3u8
-#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS SD Opc.2
-http://181.119.177.253:8000/play/a05y/index.m3u8
-#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS HD Opc.3
-http://45.228.234.62:8000/play/a03g/index.m3u8
-#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://teleon.tv/
-https://signal.teleon.live/play/mZVS9wM6kHbL3OlEyPnCwt6gF2314LegOk91sT6waf-R3KbUWMkrtvuPXkbEyhYQyHTrPWB7Cx8S9rnDsl8-ANQ-1CPExwggchQ.m3u8?token=test
-#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD Opc.2
-http://186.33.0.57:8000/play/a02q/index.m3u8
-#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD Opc.3
-http://45.228.234.62:8000/play/a03w/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/mdfiWG9.png" group-title="El Salvador",Canal 3 Impresionante SD
-https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/rdeUErb.png" group-title="El Salvador",Canal 9
-https://optitelsm.samnetsv.com/play/a0r5/index.m3u8
-#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES
-https://streamingcws30.com/tves/videotves/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES Opc.2
-http://45.5.117.187:8000/play/a00f/index.m3u8
-#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES SD Opc.3
-http://45.5.117.187:8000/play/a00b/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/itqQEux.png" group-title="El Salvador",Canal 11 TuTV HD
-https://stream.giostreaming.app/canal11/canal11.m3u8
-#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD 
-http://45.167.1.139:8000/play/a01x
-#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD Opc.2
-http://181.119.177.253:8000/play/a05z/index.m3u8
-#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD Opc.3
-http://186.33.0.57:8000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/chDfcdsK/canal-trv-sv.png" group-title="El Salvador",Canal TRV
-https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal19.sv" tvg-logo="https://i.postimg.cc/2jBJB80V/tse3-mm-bing-net-OIP(1).png" group-title="El Salvador",Megavision Canal 19 HD
-https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="Canal21.sv" tvg-logo="https://i.postimg.cc/nLbfC9t5/tse3-mm-bing-net-OIP.png" group-title="El Salvador",Megavision Canal 21 HD
-https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
-#EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-logo="https://i.imgur.com/nsXXEUZ.png" group-title="El Salvador",TVO Canal 23 SD Opc.2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
-#EXTVLCOPT:http-referrer=https://tvocanal23.com/tvo-en-vivo/
-https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7
-http://177.53.153.21:8000/play/a18i/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7 Opc.2
-http://187.245.231.227:8000/play/a0tx/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7 Opc.3
-http://186.5.77.99:8000/play/a0no/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/prNNXx7q/rtv-canal-57-sv.png" group-title="El Salvador",RTV Canal 57 HD
-https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
-#EXTINF:-1 tvg-logo="" group-title="El Salvador",Canal 58 HD
-https://183.giatvcdn.com/giatv/giatv-canal58elsalvador/canal58elsalvador/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV
-https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV Opc.2
-http://167.249.23.67:8000/play/a05i/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV Opc.3
-http://167.249.23.102:8000/play/SolTv/index.m3u8
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOhkQ31fCGQsK2s6X4OvOY44dcMF_wiuKRK-OxLuLxZED_3QoVhXN1mzc&s=10" group-title="El Salvador",TL+ HD Santa Ana
-https://cdn.global.elektamedia.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-logo="https://www.tvcnetwork.net/wp-content/uploads/2021/10/TVC-08.png" group-title="El Salvador",TVC Network HD
-#EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75
-https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
-#EXTINF:-1 tvg-logo="https://wowelsalvador.com/sitepad-data/uploads/2025/11/LOGO-WOW-TV-TU-CANAL-VERDE-DEGRADADO.png" group-title="El Salvador",WOW TV HD
-https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH HD Nacional
 https://live.streamhch.com/live/streams/hch1.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2CB5ezq.png" group-title="Honduras",HCH SD Nacional Opc.2
@@ -1184,6 +1119,14 @@ http://200.60.124.25:8000/play/a0j1/index.m3u8
 http://181.78.21.171:8000/play/a02h/index.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV Opc.2
 http://138.117.110.151:8000/play/a0dt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="Colombia",Teleantioquia SD
+http://38.236.104.251:51002/play/a03j/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/LNl2o9q.jpg" group-title="Colombia",CNC Valledupar HD
+http://38.190.4.166:8000/play/a09x/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV
+http://191.97.55.72:8000/play/a021/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSrTi0kkVY2z9ttrNQRyDmm7KqI3WiP8ABhpZMXfKrLV0yFwCrTd1GL-A&s=10" group-title="Colombia",HOGAR TV
+http://181.78.12.127:9000/play/a01k
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador", Ecuavisa Nacional
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa/.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Hl5wowk.png" group-title="Ecuador", Ecuavisa Guayaquil Guayas
@@ -1286,6 +1229,8 @@ http://181.119.97.124:8000/play/telepremier/index.m3u8
 https://cloud37.ecuatel.com/ciracutv/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/oukGx28.png" group-title="Ecuador", Curiquingue TV HD (Pichincha)
 https://live.teve.pro/live/oscar-martinez/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/okK02EN.png" group-title="Ecuador",TC Television SD
+http://181.174.228.40:8000/play/a0nh/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Perú", Latina HD Nacional
 https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MOsWriY.png" group-title="Perú", Latina HD NacionalOpc.2
@@ -1547,6 +1492,16 @@ https://redirector.dps.live/hls/tvr/playlist.m3u8
 https://v2.tustreaming.cl/tevex/index.m3u8
 #EXTINF:-1 tvg-logo="https://canal11aysen.cl/wp-content/uploads/2022/05/canal-once-puerto-aysen-150x150.png" group-title="Chile",Canal 11 (Aysen)
 https://v2.tustreaming.cl/canal11aysen/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="Chile",Mega HD
+http://177.93.59.25:19000/play/a011
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD
+http://190.109.31.220:8000/play/a12e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/JWbkFrrC/Canal-13-2018.png" group-title="Chile",Canal 13 HD
+http://181.174.231.129:8000/play/a0lk
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile",TVN HD
+http://190.119.112.28:8000/play/a05w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="Chile",TVN HD
+http://181.79.89.25:8000/play/a031
 #EXTINF:-1 tvg-id="Telefe.ar" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="Argentina",Telefe HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
@@ -1987,6 +1942,12 @@ https://canalda.rgradio.net:3084/live/canaldalive.m3u8
 https://cdnfox.hostlagarto.com/cct49/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg" group-title="República Dominicana",Extra 86 TV HD
 https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8
+#EXTINF:-1 tvg-id="TeleAntillas.dr" tvg-logo="https://i.imgur.com/G1pJZkC.png" group-title="República Dominicana",Tele Antillas SD
+http://45.184.103.250:8888/play/a0mi/index.m3u8
+#EXTINF:-1 tvg-id="Telesistema11.dr" tvg-logo="https://i.imgur.com/ZzeZKCu.png" group-title="República Dominicana",Telesistemas 11 SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://telesistema11.com.do/
+https://www.dailymotion.com/video/x80ac48
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela", Venevisión
 http://181.78.8.199:8000/play/a0if/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/gm1m8hW.png" group-title="Venezuela", VenevisiónOpc.2
@@ -2358,6 +2319,89 @@ https://flu-01.hucame.es/TG7/index.fmp4.m3u8
 https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/TbevWX4.png" group-title="España", Popular TV Melilla Melilla
 https://5940924978228.streamlock.net/8009/ngrp:8009_all/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://teleon.tv/
+https://signal.teleon.live/play/0ovixKuZzOTGRRxCwa_ABQhsugeFdXFpCvtA19dpt-tZ8gPAxrJ15aqAsAon_EoLkncMzLuBVGLc1uKPcd2BzLq5ophNY_jwgwJvAWal.m3u8?token=test
+#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS SD Opc.2
+http://181.119.177.253:8000/play/a06f/index.m3u8
+#EXTINF:-1 tvg-id="Canal2.sv" tvg-logo="https://i.ibb.co/ccx6tKDg/Canal-2-El-Salvador-2005.png" group-title="El Salvador - TCS",Canal 2 TCS HD Opc.3
+http://45.5.116.228:8000/play/a04d/index.m3u8
+#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://teleon.tv/
+https://signal.teleon.live/play/rP9_TAOqGedqe0XHS4ZRgYZBI9V78fDojJfie5Ph5WuMlJ_XA_TDw0mimsmUS9v6VgHDGGg6UyM5QuQOztz59w6e_WwQI3YXBVVIPh7zAQ.m3u8?token=test
+#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS SD Opc.2
+http://190.61.101.11:7050/play/a06y/index.m3u8?hls
+#EXTINF:-1 tvg-id="Canal4.sv" tvg-logo="https://i.ibb.co/N6FNk58k/Canal-4-TCS.png" group-title="El Salvador - TCS",Canal 4 TCS HD Opc.3
+http://186.33.0.57:8000/play/a03h/index.m3u8
+#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://teleon.tv/
+http://38.95.86.104:61400/play/a02c/index.m3u8
+#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS SD Opc.2
+http://181.119.177.253:8000/play/a05y/index.m3u8
+#EXTINF:-1 tvg-id="Canal6.sv" tvg-logo="https://i.imgur.com/M4muPLK.png" group-title="El Salvador - TCS",Canal 6 TCS HD Opc.3
+http://45.228.234.62:8000/play/a03g/index.m3u8
+#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://teleon.tv/
+https://signal.teleon.live/play/mZVS9wM6kHbL3OlEyPnCwt6gF2314LegOk91sT6waf-R3KbUWMkrtvuPXkbEyhYQyHTrPWB7Cx8S9rnDsl8-ANQ-1CPExwggchQ.m3u8?token=test
+#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD Opc.2
+http://186.33.0.57:8000/play/a02q/index.m3u8
+#EXTINF:-1 tvg-id="VTV.sv" tvg-logo="https://i.postimg.cc/TPgVXb8p/SVPlus.png" group-title="El Salvador - TCS",SV+ SD Opc.3
+http://45.228.234.62:8000/play/a03w/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/mdfiWG9.png" group-title="El Salvador",Canal 3 Impresionante SD
+https://cloud2.streaminglivehd.com:2020/hls/8036/8036.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/rdeUErb.png" group-title="El Salvador",Canal 9
+https://optitelsm.samnetsv.com/play/a0r5/index.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES
+https://streamingcws30.com/tves/videotves/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES Opc.2
+http://45.5.117.187:8000/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="Canal10.sv" tvg-logo="https://i.imgur.com/y2ppMnY.png" group-title="El Salvador",Canal 10 TVES SD Opc.3
+http://45.5.117.187:8000/play/a00b/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/itqQEux.png" group-title="El Salvador",Canal 11 TuTV HD
+https://stream.giostreaming.app/canal11/canal11.m3u8
+#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD 
+http://45.167.1.139:8000/play/a01x
+#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD Opc.2
+http://181.119.177.253:8000/play/a05z/index.m3u8
+#EXTINF:-1 tvg-id="Canal12.sv" tvg-logo="https://i.imgur.com/UGDbp3O.png" group-title="El Salvador",Canal 12 SD Opc.3
+http://186.33.0.57:8000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/chDfcdsK/canal-trv-sv.png" group-title="El Salvador",Canal TRV
+https://stream.ontvmx.com/ontv/CNMLXR0Z6FPtGdjcI4/playlist.m3u8
+#EXTINF:-1 tvg-id="Canal19.sv" tvg-logo="https://i.postimg.cc/2jBJB80V/tse3-mm-bing-net-OIP(1).png" group-title="El Salvador",Megavision Canal 19 HD
+https://mgvchannel19-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="Canal21.sv" tvg-logo="https://i.postimg.cc/nLbfC9t5/tse3-mm-bing-net-OIP.png" group-title="El Salvador",Megavision Canal 21 HD
+https://mgvchannel21-ioriver-cdn.encoders.immergo.tv/master.m3u8
+#EXTINF:-1 tvg-id="TVOCanal23.sv" tvg-logo="https://i.imgur.com/nsXXEUZ.png" group-title="El Salvador",TVO Canal 23 SD Opc.2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0
+#EXTVLCOPT:http-referrer=https://tvocanal23.com/tvo-en-vivo/
+https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7
+http://177.53.153.21:8000/play/a18i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7 Opc.2
+http://187.245.231.227:8000/play/a0tx/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/fyCC8R6.png" group-title="El Salvador",TVM 25 SD 24/7 Opc.3
+http://186.5.77.99:8000/play/a0no/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/prNNXx7q/rtv-canal-57-sv.png" group-title="El Salvador",RTV Canal 57 HD
+https://stream.giostreaming.app/rtvcanal57/rtvcanal57.m3u8
+#EXTINF:-1 tvg-logo="" group-title="El Salvador",Canal 58 HD
+https://183.giatvcdn.com/giatv/giatv-canal58elsalvador/canal58elsalvador/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV
+https://videostream.shockmedia.com.ar/hls/canalsoltv/canalsoltv.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV Opc.2
+http://167.249.23.67:8000/play/a05i/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jaBxxpt.png" group-title="El Salvador",Sol TV Opc.3
+http://167.249.23.102:8000/play/SolTv/index.m3u8
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOhkQ31fCGQsK2s6X4OvOY44dcMF_wiuKRK-OxLuLxZED_3QoVhXN1mzc&s=10" group-title="El Salvador",TL+ HD Santa Ana
+https://cdn.global.elektamedia.com/live/c7eds/TLMasSV_SantaAna/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvcnetwork.net/wp-content/uploads/2021/10/TVC-08.png" group-title="El Salvador",TVC Network HD
+#EXTVLCOPT:http-referrer=https://player.castr.com/live_d0b3cf70e24111ed8ed2951b4c7d1b75
+https://stream.castr.com/643880749cf895435bf8eadf/live_d0b3cf70e24111ed8ed2951b4c7d1b75/index.m3u8
+#EXTINF:-1 tvg-logo="https://wowelsalvador.com/sitepad-data/uploads/2025/11/LOGO-WOW-TV-TU-CANAL-VERDE-DEGRADADO.png" group-title="El Salvador",WOW TV HD
+https://service.cdn-stream.com/wow/wow_tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="Anime",EnerGeek Retro América Latina
 https://cl-2.backend.energeek.cl/bkp/egretroweb/index.m3u8?token=W3bEnerG33k2026
 #EXTINF:-1 tvg-logo="https://cdn.energeek.cl/logos/EG-Retro-2025_pfp.png" group-title="Anime",EnerGeek Retro América LatinaOpc.2
@@ -2470,6 +2514,10 @@ https://www.twitch.tv/shinchan_oficial
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 https://www.twitch.tv/yugioh_castellano
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Anime",ETC TV
+http://186.5.77.99:8000/play/a0qs/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/RVYgh7h9/ETC-Logo.png" group-title="Anime",ETC TV
+http://38.56.111.14:8000/play/a00k/index.m3u8
 #EXTINF:-1 group-title="Doramas / Asia" tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/artwork/18918110-1ab1-4aa8-9879-24473b095497.jpeg", K-Drama+ Rakuten
 https://ca7c8b78.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWVzX0tEcmFtYV9ITFM/manifest.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES200040YF_20260127T040143SQUARE.png" group-title="Doramas / Asia",Series K-Drama
@@ -2969,6 +3017,28 @@ http://190.60.39.219:8000/play/a01z/index.m3u8
 http://201.186.41.99:8001/play/a06e/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_FAMILY.png" group-title="Cine / Películas Premium",FMH Family [Opc.3]
 http://38.3.176.165:15002/play/a039/index.m3u8
+#EXTINF:-1 tvg-id="UniversalCinema.ni" tvg-logo="https://i.imgur.com/XxfET68.png" group-title="Cine / Películas Premium",Universal Cinema HD
+http://201.218.140.30:9000/play/a0gv
+#EXTINF:-1 tvg-id="UniversalComedy.ni" tvg-logo="https://i.imgur.com/avBL8pQ.png" group-title="Cine / Películas Premium",Universal Comedy HD
+http://38.236.184.24:8000/play/a059/index.m3u8
+#EXTINF:-1 tvg-id="HBOPlus.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/960px-Logohboplus2019.svg.png" group-title="Cine / Películas Premium",HBO Plus HD
+http://181.119.110.231:8080/play/a01a/index.m3u8
+#EXTINF:-1 tvg-id="HBOPop.ni" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/960px-HBO_Pop.svg.png",HBO POP HD
+http://45.226.205.248:48000/play/a0ca/index.m3u8
+#EXTINF:-1 tvg-id="HBOXtreme.gt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/960px-HBO_Xtreme.svg.png" group-title="Cine / Películas Premium",HBO Xtreme HD
+http://186.33.57.64:9000/play/a00x/index.m3u8
+#EXTINF:-1 tvg-id="WarnerChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner Channel SD
+http://191.97.62.126:9000/play/a076/index.m3u8
+#EXTINF:-1 group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/ZgP2hE3.png",Cine Familiar HD
+http://45.226.205.243:48000/play/a0e7/index.m3u8
+#EXTINF:-1 tvg-id="StarChannel.sv" group-title="Cine / Películas Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",STAR Channel HD
+http://181.119.233.211:8000/play/a02r
+#EXTINF:-1 tvg-id="DePelicula.sv" tvg-logo="https://i.imgur.com/aksM8pa.png" group-title="Cine / Películas Premium",De Película SD
+http://209.14.98.42:8000/play/a0x0/index.m3u8
+#EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película HD
+http://181.119.177.253:8000/play/a0dr/index.m3u8
+#EXTINF:-1 tvg-id="DePelicula.sv" group-title="Cine / Películas Premium" tvg-logo="https://i.imgur.com/aksM8pa.png",De Película SD
+http://167.249.29.104:8000/play/a09j/index.m3u8
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD Opc.1
 http://186.148.196.100:8000/play/a01p
 #EXTINF:-1 tvg-id="Univision.hn" group-title="Entretenimiento Premium" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png",Univision HD Opc.2
@@ -3173,6 +3243,16 @@ http://201.240.104.137:8000/play/mtvm/index.m3u8
 http://181.79.87.130:8000/play/a0en/index.m3u8
 #EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD Opc.3
 http://181.78.88.113:9800/play/a0gs/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Entretenimiento Premium",Unimas HD
+http://45.5.117.57:8200/play/a0i6/index.m3u8
+#EXTINF:-1 tvg-id="Pasiones.gt" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/VGnbWjO.png",Pasiones HD
+http://190.61.40.70:7085/play/a0hl/index.m3u8
+#EXTINF:-1 tvg-id="RCNNovelas.ni" group-title="Entretenimiento Premium" tvg-logo="https://i.imgur.com/9wxdWNQ.png",RCN Novelas SD
+http://45.5.117.188:8000/play/a031/index.m3u8
+#EXTINF:-1 tvg-id="Lifetime.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Logo_Lifetime_2020.svg/960px-Logo_Lifetime_2020.svg.png" group-title="Entretenimiento Premium",Lifetime SD
+http://190.60.47.182:8000/play/a0cj/index.m3u8
+#EXTINF:-1 tvg-id="MTV.sv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsi-NGZhblCE0Ll0cwiUyR6XY5SadlILuEEOtxG3EVdg&s=10" group-title="Entretenimiento Premium",MTV HD
+http://168.194.103.219:2550/play/a04c/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a5/Teleonce_Logo_2021_%28cropped%29.svg" group-title="Entretenimiento / Cine / Series", TeleOnce Puerto Rico
 https://live.11-cdn.com/TeleOnce/3fc63fe00050c646635f16b071cd33e2.sdp/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/2312Luq.png" group-title="Entretenimiento / Cine / Series", Cali TV Cali - Colombia
@@ -3446,6 +3526,10 @@ https://edge.essastream.com/borealtelevision/playlist.m3u8
 http://190.119.112.28:8000/play/a07y/index.m3u8
 #EXTINF:-1 tvg-logo="https://miamitv.com/img/channels/fit/positivejamz.webp" group-title="Entretenimiento / Cine / Series",Miami TV Positive Jamz
 https://webstream.miamitv.com/positivejamz/_definst_/positivejamz/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/794a1a_8103164897ab4379ae5105ce4f2fdf94~mv2.png/v1/fill/w_458,h_302,al_c,q_85,usm_2.00_1.00_0.00,enc_avif,quality_auto/ChatGPT%20Image%2018%20jun%202026%2C%2002_39_27%20p_m_.png" group-title="Entretenimiento / Cine / Series",GTV Online
+https://video0.rogohosting.com:19360/gproducciones/gproducciones.m3u8
+#EXTINF:-1 tvg-logo="https://image-resizer-cloud-cdn.cms.api.canela.tv/image/3052A289-026D-43E2-A4E5-577140AAA913/0-16x9.jpg?width=160&updatedTime=0&dt=Web" group-title="Entretenimiento / Cine / Series",Thema Vive Kanal Drama
+http://45.130.161.15:8000/play/a03e/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Telemundo Noticias",Telemundo Noticias Texas Opc.1
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/c645024e-07d4-4cb0-8dae-4e7111774f4f/3.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="Telemundo Noticias",Telemundo Noticias Texas Opc.2
@@ -3580,6 +3664,12 @@ http://190.60.39.220:8000/play/a01u/index.m3u8
 http://181.79.92.47:18000/play/a02n/index.m3u8
 #EXTINF:-1 tvg-id="DiscoveryScience.ni" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="Documentales y Cultura",Discovery Science SD [Opc.2]
 http://45.130.161.15:8000/play/a00f/index.m3u8
+#EXTINF:-1 tvg-id="AnimalPlanet.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Documentales y Cultura",Animal Planet SD
+http://181.79.151.187:9000/play/a01d
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Documentales y Cultura",History Channel SD
+http://190.117.20.34:8000/play/a0e4/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Documentales y Cultura",Nat Geo HD
+http://179.1.139.84:8000/play/a0kt/index.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png" group-title="Informativos", CNN en Español Internacional / América
 https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist/amg00803-cnnfastinternational-cnnesponal-lges/playlist.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.sv" group-title="Informativos" tvg-logo="https://download.logo.wine/logo/CNN/CNN-Logo.wine.png",CNN en Español Internacional / América Opc.2
@@ -3897,6 +3987,8 @@ http://201.240.104.137:8000/play/niki/index.m3u8
 http://138.99.179.64:8000/play/a03y/index.m3u8
 #EXTINF:-1 tvg-logo="https://go.wintv.pe/cache/logos256/FMH_KIDS.png" group-title="Infantiles",FMH Kids [Opc.3]
 http://181.225.96.98:8000/play/a01w/index.m3u8
+#EXTINF:-1 tvg-id="Nickelodeon.ni" group-title="Infantiles" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon SD
+http://38.236.104.254:51002/play/a004/index.m3u8
 #EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/tmc_main.png" group-title="Música",Totalmusic Internacional
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://static.elektamedia.com/ch/tmc_80s.png" group-title="Música",Totalmusic 80s Internacional
@@ -4111,6 +4203,12 @@ https://eu1.servers10.com:8081/8068/index.m3u8
 #KODIPROP:inputstream.adaptive.stream_headers=User-Agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://latinostv.cl/
 https://origin-us-free.streaminghd.cl/latinostv/latinostv/playlist.m3u8
+#EXTINF:-1 tvg-id="HTV.sv" tvg-logo="https://www.kindpng.com/picc/m/458-4585853_htv-logo-hd-png-download.png" group-title="Música",HTV SD
+http://167.250.223.26:9998/play/a02i/index.m3u8
+#EXTINF:-1 tvg-id="ExaTV.cr" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/EXATV2009.jpg" group-title="Música",EXA TV SD
+http://45.228.234.62:8000/play/a05a/index.m3u8
+#EXTINF:-1 tvg-id="ExaTV.cr" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/da/EXATV2009.jpg" group-title="Música",EXA TV SD
+http://186.33.0.57:8000/play/a042/index.m3u8
 #EXTINF:-1 group-title="FIFA+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/960px-FIFA%2B_%282025%29.svg.png", FIFA+ Internacional
 https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/960px-FIFA%2B_%282025%29.svg.png" group-title="FIFA+",FIFA+ ES Internacional
@@ -4361,6 +4459,14 @@ http://45.4.3.177:9999/play/a0bi
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-69814bbff871095eafc65925.m3u8?x-plex-token=bzXsyCYJ-nkBVKHm7df_
 #EXTINF:-1 tvg-logo="https://i.ibb.co/gMhWB50y/OIP.png" group-title="Deportes", Women's Sports Network (EE.UU.) [EN]
 https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3b76-630fa9e577ec3866def38fa2.m3u8?x-plex-token=PAJPssNuqYz84qKe6xog
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021_logo.svg/960px-TNT_Sports_2021_logo.svg.png" group-title="Deportes",TNT Sports Premium
+http://190.83.15.112:8000/play/a09e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="Deportes",DAZN HD
+http://200.50.155.180:8010/play/DAZN/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qRkxSrkG/768px-DAZN-La-Liga-logo-svg.png" group-title="Deportes",DAZN La Liga HD
+http://200.115.120.1:8000/play/ca081/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/7Xndgxk.png" group-title="Deportes",Ovacion TV
+https://5949aa132c8fb.streamlock.net:1963/iptvovacion2/liveovacion2tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DSports",DSports Opc. 1
 http://38.252.208.34:40000/play/a0at/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/960px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="DSports",DSports Opc. 2
@@ -4511,6 +4617,8 @@ http://190.119.143.218:8000/play/a0l5/index.m3u8
 http://201.240.104.137:8000/play/a0g4/index.m3u8
 #EXTINF:-1 tvg-id="ESPN2.sv" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="ESPN",ESPN 2 HD - (Opc.3)
 http://45.130.161.15:8000/play/a02x/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="ESPN",ESPN Premium HD
+http://45.172.218.130:8000/play/a17a/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/xWgt9N4/enlace-tbn.png" group-title="Religiosos",Enlace Internacional HD
 https://livecdnusa.enlace.plus/enlace/master.m3u8
 #EXTINF:-1 tvg-id="EWTN.sv" tvg-logo="https://i.imgur.com/KvpMbkd.png" group-title="Religiosos",EWTN Internacional
@@ -5037,3 +5145,21 @@ http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237645.mkv
 http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237646.mkv
 #EXTINF:-1 tvg-name="Los Pitufos: Cuento de Navidad (2011)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/mXGT32oOHNJobzXhTrXExcqdsep.jpg" group-title="VOD-ESPECIAL-NAVIDAD",Los Pitufos: Cuento de Navidad (2011)
 http://ccf.center:8444/movie/amaliasegura805/UdAEHBNacE/237647.mkv
+#EXTINF:-1 tvg-id="Canal3.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Canal-3-Guatemala-en-VIVO-Online-en-directo-1068x601.png" group-title="Guatemala",Canal 3 El Super Canal SD
+https://ddycmnicl95kp.cloudfront.net/live/i8bocdjcqa5r/master.m3u8
+#EXTINF:-1 tvg-id="Canal7-Televisiete.gt" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2016/05/Televisiete-Guatemala-en-vivo-Online.png" group-title="Guatemala",Canal 7 Televisiete SD
+https://ddycmnicl95kp.cloudfront.net/live/hm8maie2jnn2/master.m3u8
+#EXTINF:-1 tvg-logo="https://www.coatevision.com/LogoCoatevisionChico.png" group-title="Guatemala",Canal 9 Coatevision
+https://www.twitch.tv/canal__9
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD
+http://200.115.120.1:8000/play/ca104/index.m3u8
+#EXTINF:-1 tvg-logo="https://alba-gt-tn23.cdn.mediatiquepress.com/wp-content/uploads/2022/12/cropped-Logo-TN23-01-e1679410540114-256x256.png" group-title="Guatemala",TN23 SD
+http://45.5.117.57:8200/play/a05f/index.m3u8
+#EXTINF:-1 tvg-logo="https://www.tvguatemalaenvivo.com/upload/TVGT-PLUS.png" group-title="Guatemala",TVGT PLUS HD
+https://stream.tvgtmedios.com/tvgt/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="Guatemala",GTV HD
+https://guastream.com:3954/multi_live/play.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/g23Ls8v2/Diseno-sin-titulo(3).png" group-title="Guatemala",GTV HD
+https://guastream.com:3954/live/canalgtvlive.m3u8
+#EXTINF:-1 tvg-logo="" group-title="Guatemala",Canal 13 HD
+https://vs20.live.opencaster.com/canal13tlcom_bef56183/index.m3u8
