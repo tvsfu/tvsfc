@@ -435,6 +435,15 @@ https://panel.innovatestream.pe:10992/stream
 #EXTINF:-1 tvg-logo="https://cdn.radoxo.com/images/peru/radio-nativa.webp?v=17935565750969&server=120&back=80C13F&control=000000&text=000000&overcontrol=FFFFFF&fa=&tw=&wa=%22%20scrolling=%22no%22%20frameborder=%22no%22%20style=%22width:%20100%;height:112px" group-title="Emisoras Internacionales",Radio Nativa 100.1 FM Peru 🇵🇪
 https://panel.innovatestream.pe:10969/stream
 
+#EXTINF:-1 tvg-id="" tvg-name="CINE NAVIDAD " tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",CINE NAVIDAD 
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425016.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CINE NAVIDAD INFANTIL" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",CINE NAVIDAD INFANTIL
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425019.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VILLANCICOS " tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",VILLANCICOS 
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425022.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="IDEAS PARA NAVIDAD" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",IDEAS PARA NAVIDAD
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425025.m3u8
+
 
 #EXTINF:-1 tvg-id="christmas-hits" tvg-name="▸ Christmas Hits (Lat-Eng)" tvg-logo="http://puntoz.net/LOGOS/christmashits220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Christmas Hits (Lat-Eng)
 https://mnw.elchamp23clor.site:443/live/israelg/YZSy8mmgqjMu/537977.m3u8
