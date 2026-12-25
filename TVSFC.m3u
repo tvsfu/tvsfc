@@ -443,6 +443,14 @@ http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425019.m3u8
 http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425022.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="IDEAS PARA NAVIDAD" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",IDEAS PARA NAVIDAD
 http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425025.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VILLANCICOS INFANTILES" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",VILLANCICOS INFANTILES
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425113.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="VILLANCICOS REMIX" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",VILLANCICOS REMIX
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425116.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="SEÑAL NAVIDEÑA" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",SEÑAL NAVIDEÑA
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425119.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="CUENTA REGRESIVA NAVIDAD" tvg-logo="https://cdn.creativefabrica.com/2025/10/10/Christmas-New-Year-Design-2026-Graphics-132827011-1-1-580x435.jpg" group-title="ESPECIAL NAVIDAD 2026 🎄",CUENTA REGRESIVA NAVIDAD
+http://solartv.cc:8080/live/56933112327wspztv1/280123ztv/425122.m3u8
 
 
 #EXTINF:-1 tvg-id="christmas-hits" tvg-name="▸ Christmas Hits (Lat-Eng)" tvg-logo="http://puntoz.net/LOGOS/christmashits220x132.png" group-title="🎄❄ ESPECIAL NAVIDAD ❄🎄  (Exclusivo)",▸ Christmas Hits (Lat-Eng)
